@@ -1,0 +1,55 @@
+## **Overview**
+
+Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate 8-day minimum stream temperature for every confluence-to-confluence reach in select Interior Columbia River Basin [ICRB] watersheds.  8-day summaries of hourly water temperature data from stream temperature loggers are used as daily model response metrics and for model parameterization and validation. Current models use LST, Julian day, and elevation as predictor variables and water temperature as the response variable, and are split by season based on the annual minumum temperature within the winter season. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data.  (McNyset et al. 2015)
+ 
+## **Pre-Processing**
+
+### Temperature logger data:
++ Summarize water temperature data as 8-day minimums. 
++ Review all data to remove common anomalies in water temperature data, such as leading and tailing air temperature readings, drying during low flow periods and burial in sediments. 
+
+### Land Surface Temperature [LST]:
++  Download MODIS 8-day LST (MOD11A2 v005) at 1 km2 spatial resolution from NASA’s Earth Observing System Data and Information System (http://reverb.echo.nasa.gov).
++  Time series gaps sometimes occur in LST due to atmospheric conditions and satellite location and function. Interpolate missing LST values (the cubic spline function from the zoo package (spline.na) works well. (http://zoo.r-forge.r-project.org/))
+
+
+### Networks:
++  Generate vector coverages of stream segments for the included basins 
++  Produce a continuous Reach Contributing Area [RCA] polygon from the network
++  Summarize elevation for each RCA (as either a mean, or the minimum at the bottom of the segment)
+ 
+
+## Code links
+
+[Wenatchee 2013-2014 8-day minimum](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
+
+[Entiat 2012-2013 8-day minimum](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Mean.Ent.2013.r.7z)
+
+## **Output**
++    8-day estimates of minimum stream temperature for every reach in the network as a .dbf table and network shapefile
++    Model parameter coefficients as .csv table
++    Model diagnostics output to screen
++    Model quality metrics as .csv table
++    Prediction error at each site/day as .csv table, .dbf table, and point shapefile
++    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
++    Image of the the above for each time step.  For example:
+![028.png](https://bitbucket.org/repo/nLkEab/images/356146598-028.png)
+## Video links
+
+[Entiat winter 2012-2013 8-day minimum](https://youtu.be/7dP9w3ER-RM)
+
+[Entiat winter 2013-2014 8-day minimum](https://youtu.be/cm_fl0DarCQ)
+
+[Entiat winter 2014-2015 8-day minimum](https://youtu.be/SkZxtQmPidI)
+
+[Tucannon winter 2011-2012 8-day minimum](https://youtu.be/s--lN7yVXJA)
+
+[Tucannon winter 2012-2013 8-day minimum](https://youtu.be/SaI-p7zYzpk)
+
+[Tucannon winter 2013-2014 8-day minimum](https://youtu.be/qeY8Ld5HNP4)
+
+[Wenatchee winter 2012-2013 8-day minimum](https://youtu.be/mKkabi8Getk)
+
+[Wenatchee winter 2013-2014 8-day minimum](https://youtu.be/oxW0jQVXUe0)
+
+[Wenatchee winter 2014-2015 8-day minimum](https://youtu.be/5M3g8Okyw9I)
