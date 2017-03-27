@@ -1,0 +1,57 @@
+## **Overview**
+
+Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate 8-day mean stream temperature for every confluence-to-confluence reach in Interior Columbia River Basin [ICRB] watersheds.  8-day summaries of hourly water temperature data from stream temperature loggers are used as model response metrics and for model parameterization and validation. Current models use LST, Julian day, and elevation as predictor variables and water temperature as the response variable, and are split by year and season based on the annual maximum temperature within the year. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data.  (McNyset et al. 2015)
+ 
+## **Pre-Processing**
+
+### Temperature logger data:
++ Summarize water temperature data as 8-day means (starting 1 Jan in each year). 
++ Review all data to remove common anomalies in water temperature data, such as leading and tailing air temperature readings, drying during low flow periods and burial in sediments. 
+
+### Land Surface Temperature [LST]:
++  Download MODIS 8-day LST (MOD11A2 v005) at 1 km2 spatial resolution from NASA’s Earth Observing System Data and Information System (http://reverb.echo.nasa.gov).
++  Time series gaps sometimes occur in LST due to atmospheric conditions and satellite location and function. Interpolate missing LST values (the cubic spline function from the zoo package (spline.na) works well. (http://zoo.r-forge.r-project.org/))
+
+
+### Networks:
++  Generate vector coverages of stream segments for the included basins 
++  Produce a continuous Reach Contributing Area [RCA] polygon from the network
++  Summarize elevation for each RCA
+
+## **Output**
++    8-day estimates of mean stream temperature for every reach in the network as a .dbf table and network shapefile
++    Model parameter coefficients as .csv table
++    Model diagnostics output to screen
++    Model quality metrics as .csv table
++    Prediction error at each site/day as .csv table, .dbf table, and point shapefile
++    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
++    Image of the the above for each time step.  For example:
+![027.png](https://bitbucket.org/repo/nLkEab/images/4243587260-027.png)
+
+## Code links
+
+[Asotin 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Asotin.2014.r.7z)
+
+[Entiat 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z)
+
+[Entiat 2013 8-day mean](https://bitbucket.org/krismcn/work/raw/86d9f50051db0dff5d1a17d8df67aa9b4a70a5a0/LST.8day.processing.and.modeling.workflow.Mean.Ent.2013.r.7z)
+
+[Entiat 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Entiat.2014.7z)
+
+[Lemhi 2011 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2011.Mn.7z)
+
+[Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
+
+[Wenatchee 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wen.2012.7z)
+
+## Video links
+
+[Asotin 2014 8-day mean](https://youtu.be/J-r2wpLOOto)
+
+[Entiat 2013 8-day mean](https://youtu.be/wPxgtRKJeKM)
+
+[Entiat 2014 8-day mean](https://youtu.be/cKzlwjw_GPE)
+
+[Lemhi 2014 8-day mean](https://youtu.be/9oipw7bnqa0)
+
+[Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
