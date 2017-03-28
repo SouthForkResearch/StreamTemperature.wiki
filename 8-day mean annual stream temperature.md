@@ -72,6 +72,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Upper Grand Ronde 2015 8-day mean](https://youtu.be/FcKvywOMpu4)
 
-[Upper Salmon 2011 8-day mean]{https://youtu.be/Lu5gHW-PgGE)
+[Upper Salmon 2011 8-day mean](https://youtu.be/Lu5gHW-PgGE)
 
 [Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
