@@ -52,6 +52,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Entiat 2014 8-day mean](https://youtu.be/cKzlwjw_GPE)
 
+[John Day 2012 8-day mean](https://youtu.be/06tcy3AYqfA)
+
 [Lemhi 2014 8-day mean](https://youtu.be/9oipw7bnqa0)
 
 [Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
