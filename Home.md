@@ -10,4 +10,4 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## [8-day winter minimum stream temperature](https://bitbucket.org/krismcn/work/wiki/Winter%20minimum%20stream%20temperature)
 
-## [8-day maximum stream temperature](https://bitbucket.org/krismcn/work/wiki/8-day%20maximum%20stream%20temperature)
+## [8-day maximum stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-maximum-stream-temperature)
