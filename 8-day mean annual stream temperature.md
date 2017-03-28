@@ -56,4 +56,22 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2014 8-day mean](https://youtu.be/9oipw7bnqa0)
 
+[Lemhi 2015 8-day mean](https://youtu.be/iPRtLA18k18)
+
+[Middle Fork Salmon/Panther Creek 2011 8-day mean](https://youtu.be/yXsZjUiMkHI)
+
+[Middle Fork Salmon/Panther Creek 2012 8-day mean](https://youtu.be/fPkzTZsZSt4)
+
+[Pahsimeroi 2011 8-day mean](https://youtu.be/p_uF0140S30)
+
+[Pahsimeroi 2012 8-day mean](https://youtu.be/iXHY4sNHlmE)
+
+[Pahsimeroi 2013 8-day mean](https://youtu.be/3fBrq6oBa5M)
+
+[Upper Grand Ronde 2014 8-day mean](https://youtu.be/aS3R4lQj35s)
+
+[Upper Grand Ronde 2015 8-day mean](https://youtu.be/FcKvywOMpu4)
+
+[Upper Salmon 2011 8-day mean]{https://youtu.be/Lu5gHW-PgGE)
+
 [Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
