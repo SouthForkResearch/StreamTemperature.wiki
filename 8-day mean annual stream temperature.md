@@ -42,6 +42,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
 
+[Upper Grand Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
+
+[Upper Grand Ronde 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd)
+
 [Upper Grand Ronde 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd)
 
 [Wenatchee 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wen.2012.7z)
@@ -69,6 +73,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Pahsimeroi 2012 8-day mean](https://youtu.be/iXHY4sNHlmE)
 
 [Pahsimeroi 2013 8-day mean](https://youtu.be/3fBrq6oBa5M)
+
+[Upper Grand Ronde 2011 8-day mean](https://youtu.be/dZ_T-5Hpyg4)
+
+[Upper Grand Ronde 2012 8-day mean](https://youtu.be/alP17lKt4fs)
 
 [Upper Grand Ronde 2013 8-day mean](https://youtu.be/QMgPnoHf4z8)
 
