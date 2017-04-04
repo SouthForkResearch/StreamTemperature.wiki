@@ -19,12 +19,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 +  Summarize elevation for each RCA (as either a mean, or the minimum at the bottom of the segment)
  
 
-## Code links
-
-[Wenatchee 2013-2014 8-day minimum](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
-
-[Entiat 2012-2013 8-day minimum](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Mean.Ent.2013.r.7z)
-
 ## **Output**
 +    8-day estimates of minimum stream temperature for every reach in the network as a .dbf table and network shapefile
 +    Model parameter coefficients as .csv table
