@@ -36,8 +36,12 @@ Although water temperature is important to stream biota, it’s difficult to col
 ![028.png](https://bitbucket.org/repo/nLkEab/images/356146598-028.png)
 
 ## Code links
+[Entiat 2012-2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Ent.12_13.r.7z)
 
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Min.Rmd)
+
+[Wenatchee 2013-2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
+
 
 ## Video links
 
