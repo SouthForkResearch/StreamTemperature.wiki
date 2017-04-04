@@ -45,7 +45,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Entiat winter 2014-2015 8-day minimum](https://youtu.be/SkZxtQmPidI)
 
-[Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/rLxTm3FdDlA)
+[Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/Dra6DgtCCl4)
 
 [Tucannon winter 2011-2012 8-day minimum](https://youtu.be/s--lN7yVXJA)
 
