@@ -38,6 +38,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Entiat 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Entiat.2014.7z)
 
+[John Day 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2011_Mn.Rmd)
+
 [Lemhi 2011 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2011.Mn.7z)
 
 [Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
@@ -57,6 +59,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Entiat 2013 8-day mean](https://youtu.be/wPxgtRKJeKM)
 
 [Entiat 2014 8-day mean](https://youtu.be/cKzlwjw_GPE)
+
+[John Day 2011 8-day mean](https://youtu.be/74b9vfuovBY)
 
 [John Day 2012 8-day mean](https://youtu.be/06tcy3AYqfA)
 
