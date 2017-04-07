@@ -50,6 +50,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Upper Grand Ronde 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd)
 
+[Upper Salmon 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
+
 [Wenatchee 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wen.2012.7z)
 
 ## Video links
@@ -89,5 +91,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Upper Grand Ronde 2015 8-day mean](https://youtu.be/FcKvywOMpu4)
 
 [Upper Salmon 2011 8-day mean](https://youtu.be/Lu5gHW-PgGE)
+
+[Upper Salmon 2013 8-day mean](https://youtu.be/Cvzq-TYJsU8)
 
 [Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
