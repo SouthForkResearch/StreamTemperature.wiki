@@ -44,6 +44,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
 
+[Middle Fork Salmon / Panther Creek 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
+
 [Upper Grand Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
 
 [Upper Grand Ronde 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd)
@@ -73,6 +75,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Middle Fork Salmon/Panther Creek 2011 8-day mean](https://youtu.be/yXsZjUiMkHI)
 
 [Middle Fork Salmon/Panther Creek 2012 8-day mean](https://youtu.be/fPkzTZsZSt4)
+
+[Middle Fork Salmon/Panther Creek 2013 8-day mean](https://youtu.be/2xUpNZF-1cU)
 
 [Pahsimeroi 2011 8-day mean](https://youtu.be/p_uF0140S30)
 
