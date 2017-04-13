@@ -38,6 +38,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Mid-Salmon/Panther Creek 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Min.Rmd)
 
+[Pahsimeroi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Min.Rmd)
+
 [Upper Salmon 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Min.Rmd)
 
 [Wenatchee 2013-2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
@@ -56,6 +58,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/Dra6DgtCCl4)
 
 [Mid-Salmon/Panther Creek 2013 8-day minimum](https://youtu.be/bfU0ZXRMF_Y)
+
+[Pahsimeroi 2013 8-day minimum](https://youtu.be/TYnN8E1AOA4)
 
 [Tucannon winter 2011-2012 8-day minimum](https://youtu.be/s--lN7yVXJA)
 
