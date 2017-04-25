@@ -55,6 +55,9 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Upper Salmon 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Mx.Rmd)
 
 [Wenatchee 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wenatchee.2011.max.7z)
+
+[Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
+
 ## Video links
 
 [Asotin 2013 8-day max](https://youtu.be/YyJ0IgXiMCo)
@@ -64,3 +67,5 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Pahsimeroi 2013 8-day max](https://youtu.be/JPYP_meWwKA)
 
 [Upper Salmon 2013 8-day max](https://youtu.be/bURzxV5uv2c)
+
+[Wenatchee 2015 8-day max](https://youtu.be/Ke5frToXnxo)
