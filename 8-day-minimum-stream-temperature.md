@@ -42,6 +42,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Upper Salmon 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Min.Rmd)
 
+[Wenatchee 2012 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Min.Rmd)
+
 [Wenatchee 2013-2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
 
 [Wenatchee 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Min.Rmd)
@@ -80,6 +82,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Wenatchee winter 2013-2014 8-day minimum](https://youtu.be/oxW0jQVXUe0)
 
 [Wenatchee winter 2014-2015 8-day minimum](https://youtu.be/5M3g8Okyw9I)
+
+[Wenatchee 2012 8-day minimum](https://youtu.be/ARxLS7GEt80)
 
 [Wenatchee 2013 8-day minimum](https://youtu.be/mPhmGODRQVE)
 
