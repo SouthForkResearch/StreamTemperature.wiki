@@ -34,7 +34,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## [Asotin]()
 
-## [Wenatchee](https://github.com/SouthForkResearch/StreamTemperature/wiki/Wenatchee)
+## [Wenatchee](https://github.com/SouthForkResearch/StreamTemperature/wiki/Wenatchee River)
 
 ## Output by metric: 
 ## [8-day mean annual stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-mean-annual-stream-temperature)
