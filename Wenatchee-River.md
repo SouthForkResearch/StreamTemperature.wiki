@@ -18,17 +18,21 @@
                             **Max**
                         </td>
                     </tr>
-                        <td>
-                            [Code]()
-                        </td>
-                        <td>
-                            [Code]()
-                        </td>
-                        <td>
-                            [Code]()
-                        </td>
                     <tr>
-                    <td>
+                        <td>
+                            [Code]()
+                        </td>
+                        <td>
+                            [Code]()
+                        </td>
+                        <td>
+                            [Code]()
+                        </td>
+                    </tr>
+                </table>
+            </tr>
+        </tr>
+    </table>
                         | [Code]() | [Code]() | [Code]() |
                     
                 | [Video]() | [Video]() | [Video]() |
