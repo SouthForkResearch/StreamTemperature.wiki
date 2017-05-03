@@ -3,14 +3,20 @@
 ## **8-day models**
 <table border=5 > 
     <tr> 
-        <td> 2011
-        </td> 
+        <th> 2011
+        </th>
+        <th> 2012
+        </th> 
         <td> 
             <table border=5 > 
                 <tr> 
-                | Mean | Min | Max |
-                ---| --- | --- |
-                | [Code]() | [Code]() | [Code]() |
+                    <td>
+                        **Mean**  Min | Max |
+                    </td>
+                </tr>
+                    <td>
+                        | [Code]() | [Code]() | [Code]() |
+                    
                 | [Video]() | [Video]() | [Video]() |
                 </tr>
             </table>
