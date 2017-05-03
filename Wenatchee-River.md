@@ -2,12 +2,6 @@
 
 ## **8-day models**
 ## 2011
-###  Mean
-* [Code]()
-* [Video]()
-###  Min
-####    [Code]()
-####    [Video]()
-###  Max
-####    [Code]()
-####    [Video]()
+Mean | Min | Max
+[Code]() | [Code]() | [Code]()
+[Video]() | [Video]() | [Video]()
