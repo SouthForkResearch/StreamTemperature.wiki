@@ -3,27 +3,22 @@
 ## **8-day models**
 <table border=5 > 
     <tr> 
-        <td> Fisrt Column of Outer Table 
+        <td> 2011
         </td> 
         <td> 
             <table border=5 > 
                 <tr> 
-                    <td>
-                    **2011** 
-                    </td> 
+                | Mean | Min | Max |
+                ---| --- | --- |
+                | [Code]() | [Code]() | [Code]() |
+                | [Video]() | [Video]() | [Video]() |
                 </tr>
-                <tr> 
-                    <td> 
-| Mean | Min | Max |
----| --- | --- |
-| [Code]() | [Code]() | [Code]() |
-| [Video]() | [Video]() | [Video]() |
-
             </table>
-                    </td> 
-                </tr> 
-        </td> 
+         <td> 
     </tr>
+
+
+     
 </table>
 
 
