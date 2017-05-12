@@ -1,0 +1,16 @@
+![Min01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/MinW_2015_8D_Mn.png)
+
+## **8-day models**
+
+
+|   | **2011** |    |   | **2012** |   |   | **2013** |   | 
+---| --- | ---| ---| ---| ---| ---| ---| ---|
+| Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
+| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() |
+| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
+
+|   | **2014** |    |   | **2015** |   |
+---| --- | ---| ---| ---| ---|
+| Mean | Min | Max | Mean | Min | Max |
+| [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd) | [Code]() | [Code]() |
+| [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/ggb_lOpB1ak) | [Video]() | [Video]() |
