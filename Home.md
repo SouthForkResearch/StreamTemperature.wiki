@@ -42,7 +42,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [Methow]()
 
-### [Minam/Wallowa]()
+### [Minam/Wallowa](https://github.com/SouthForkResearch/StreamTemperature/wiki/Minam-Wallowa-River)
 
 ### [Middle Fork Salmon/Panther Creek]()
 
