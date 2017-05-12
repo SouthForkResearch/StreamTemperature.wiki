@@ -65,4 +65,4 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [8-day maximum stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-maximum-stream-temperature)
 
-#### Contact Kris McNyset at krismcn -at- southforkresearch.org
+#### Contact Kris McNyset at kris -at- southforkresearch.org
