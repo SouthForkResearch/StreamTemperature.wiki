@@ -12,5 +12,5 @@
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Max.Rmd) |
-| [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/ggb_lOpB1ak) | [Video](https://youtu.be/ou6iLsv9fNM) | [Video](https://youtu.be/yKZ55TAJLhI) |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd) | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Max.Rmd) |
+| [Video](https://youtu.be/Umnocf6K23Q) | [Video]() | [Video]() | [Video](https://youtu.be/ggb_lOpB1ak) | [Video](https://youtu.be/ou6iLsv9fNM) | [Video](https://youtu.be/yKZ55TAJLhI) |
