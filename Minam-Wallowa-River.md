@@ -6,8 +6,8 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
+| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd) | [Code]() | [Code]() |
+| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/vcort_rDefc) | [Video]() | [Video]() |
 
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
