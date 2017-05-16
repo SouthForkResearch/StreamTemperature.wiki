@@ -38,7 +38,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [John Day]()
 
-### [Lemhi]()
+### [Lemhi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lemhi-River)
 
 ### [Methow]()
 
