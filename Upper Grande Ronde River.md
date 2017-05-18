@@ -12,5 +12,5 @@
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd) | [Code]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/exTdpKQQ92s) | [Video]() |
+| [Code]() | [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Max.Rmd) |
+| [Video]() | [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/exTdpKQQ92s) | [Video](https://youtu.be/ECaGBz6C29k) |
