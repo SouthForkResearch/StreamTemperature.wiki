@@ -44,6 +44,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Mid-Salmon / Panther Creek 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Max.Rmd)
 
+[Minam / Wallowa 2014 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Max.Rmd)
+
 [Minam / Wallowa 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Max.Rmd)
 
 [Pahsimeroi 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mx.Rmd)
@@ -69,6 +71,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Asotin 2013 8-day max](https://youtu.be/YyJ0IgXiMCo)
 
 [Mid-Salmon / Panther Creek 2013 8-day max](https://youtu.be/wMQiORAxi3Q)
+
+[Minam / Wallowa 2014 8-day max](https://youtu.be/bOLWPxgBd_s)
 
 [Minam / Wallowa 2015 8-day max](https://youtu.be/yKZ55TAJLhI)
 

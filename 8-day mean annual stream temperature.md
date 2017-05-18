@@ -48,6 +48,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Middle Fork Salmon / Panther Creek 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
 
+[Minam / Wallowa 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd)
+
+[Minam / Wallowa 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd)
+
 [Minam / Wallowa 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
 
 [Upper Grand Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
@@ -83,6 +87,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Middle Fork Salmon/Panther Creek 2012 8-day mean](https://youtu.be/fPkzTZsZSt4)
 
 [Middle Fork Salmon/Panther Creek 2013 8-day mean](https://youtu.be/2xUpNZF-1cU)
+
+[Minam / Wallowa 2013 8-day mean](https://youtu.be/vcort_rDefc)
+
+[Minam / Wallowa 2014 8-day mean](https://youtu.be/Umnocf6K23Q)
 
 [Minam / Wallowa 2015 8-day mean](https://youtu.be/ggb_lOpB1ak)
 
