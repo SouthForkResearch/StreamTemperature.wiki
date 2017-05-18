@@ -34,13 +34,19 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Min.Rmd)
 
+[Lemhi 2015 8-day minimum]()
+
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Min.Rmd)
 
 [Mid-Salmon/Panther Creek 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Min.Rmd)
 
+[Minam / Wallowa 2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Min.Rmd)
+
 [Minam / Wallowa 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Min.Rmd)
 
 [Pahsimeroi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Min.Rmd)
+
+[Upper Grande Ronde 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd)
 
 [Upper Salmon 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Min.Rmd)
 
@@ -65,9 +71,13 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2013 8-day minimum](https://youtu.be/MBnuEh4ySOM)
 
+[Lemhi 2015 8-day minimum](https://youtu.be/rvqm_ZGz5sc)
+
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/Dra6DgtCCl4)
 
 [Mid-Salmon/Panther Creek 2013 8-day minimum](https://youtu.be/bfU0ZXRMF_Y)
+
+[Minam / Wallowa 2014 8-day minimum](https://youtu.be/m2R7gw6FEok)
 
 [Minam / Wallowa 2015 8-day minimum](https://youtu.be/ou6iLsv9fNM)
 
@@ -78,6 +88,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Tucannon winter 2012-2013 8-day minimum](https://youtu.be/SaI-p7zYzpk)
 
 [Tucannon winter 2013-2014 8-day minimum](https://youtu.be/qeY8Ld5HNP4)
+
+[Upper Grande Ronde 2015 8-day minimum](https://youtu.be/exTdpKQQ92s)
 
 [Upper Salmon 2013 8-day minimum](https://youtu.be/dbBucQe5Q4w)
 

@@ -50,7 +50,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [South Fork Salmon]()
 
-### [Upper Grand Ronde]()
+### [Upper Grand Ronde](https://github.com/SouthForkResearch/StreamTemperature/wiki/Upper-Grande-Ronde-River)
 
 ### [Upper Salmon]()
 
