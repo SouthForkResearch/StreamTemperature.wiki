@@ -64,6 +64,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Wenatchee 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wen.2012.7z)
 
+[Wenatchee 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Mn.Rmd)
+
 ## Video links
 
 [Asotin 2014 8-day mean](https://youtu.be/J-r2wpLOOto)
@@ -115,3 +117,5 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Upper Salmon 2013 8-day mean](https://youtu.be/Cvzq-TYJsU8)
 
 [Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
+
+[Wenatchee 2014 8-day mean](https://youtu.be/KMBEbAKXNfE)
