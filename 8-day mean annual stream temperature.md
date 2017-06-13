@@ -46,6 +46,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
 
+[Methow 2014 8-day mean]()
+
 [Middle Fork Salmon / Panther Creek 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
 
 [Minam / Wallowa 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd)
@@ -53,6 +55,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Minam / Wallowa 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd)
 
 [Minam / Wallowa 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
+
+[South Fork Salmon 2014 8-day mean]()
+
+[Tucannon 2014 8-day mean]()
 
 [Upper Grand Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
 
@@ -84,6 +90,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Lemhi 2015 8-day mean](https://youtu.be/iPRtLA18k18)
 
+[Methow 2012 8-day mean](https://youtu.be/IcyWtr_nhqc)
+
+[Methow 2014 8-day mean](https://youtu.be/d9_zW20UnGk)
+
 [Middle Fork Salmon/Panther Creek 2011 8-day mean](https://youtu.be/yXsZjUiMkHI)
 
 [Middle Fork Salmon/Panther Creek 2012 8-day mean](https://youtu.be/fPkzTZsZSt4)
@@ -101,6 +111,12 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Pahsimeroi 2012 8-day mean](https://youtu.be/iXHY4sNHlmE)
 
 [Pahsimeroi 2013 8-day mean](https://youtu.be/3fBrq6oBa5M)
+
+[South Fork John Day 2014 8-day mean](https://youtu.be/5xidiANH6ec)
+
+[South Fork Salmon 2014 8-day mean](https://youtu.be/R52DSwgCXTA)
+
+[Tucannon 2014 8-day mean](https://youtu.be/46KmlDw55cw)
 
 [Upper Grand Ronde 2011 8-day mean](https://youtu.be/dZ_T-5Hpyg4)
 

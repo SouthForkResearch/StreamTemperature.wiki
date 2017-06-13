@@ -64,15 +64,19 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Wenatchee 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Mx.Rmd)
 
-[Wenatchee 2014 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Max.Rmd)
-
 [Wenatchee 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Mx.Rmd)
+
+[Wenatchee 2014 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Max.Rmd)
 
 [Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
 
 ## Video links
 
 [Asotin 2013 8-day max](https://youtu.be/YyJ0IgXiMCo)
+
+[Lemhi 2014 8-day max](https://youtu.be/N0bXl4Zn19E)
+
+[Methow 2011 8-day max](https://youtu.be/goBgEqloqDA)
 
 [Mid-Salmon / Panther Creek 2013 8-day max](https://youtu.be/wMQiORAxi3Q)
 
@@ -81,6 +85,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Minam / Wallowa 2015 8-day max](https://youtu.be/yKZ55TAJLhI)
 
 [Pahsimeroi 2013 8-day max](https://youtu.be/JPYP_meWwKA)
+
+[Tucannon 2013 8-day max](https://youtu.be/boG3SoCoovQ)
 
 [Upper Grande Ronde 2015 8-day max](https://youtu.be/ECaGBz6C29k)
 
@@ -93,3 +99,5 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Wenatchee 2014 8-day max](https://youtu.be/wRkMQYe2ylo)
 
 [Wenatchee 2015 8-day max](https://youtu.be/Ke5frToXnxo)
+
+[Yankee Fork 2013 8-day max](https://youtu.be/M6YDZkOW13I)
