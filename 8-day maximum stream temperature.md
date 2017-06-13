@@ -86,6 +86,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Pahsimeroi 2013 8-day max](https://youtu.be/JPYP_meWwKA)
 
+[Secesh 2011 8-day max](https://youtu.be/wX5qyduDuoI)
+
+[Tucannon 2011 8-day max](https://youtu.be/5EVBdzxrhaQ)
+
 [Tucannon 2013 8-day max](https://youtu.be/boG3SoCoovQ)
 
 [Upper Grande Ronde 2015 8-day max](https://youtu.be/ECaGBz6C29k)
