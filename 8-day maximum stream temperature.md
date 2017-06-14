@@ -56,6 +56,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Secesh 2013 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Secesh.2013.max.7z)
 
+[Tucannon 2011 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Max.Rmd)
+
+[Tucannon 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Max.Rmd)
+
 [Upper Grande Ronde 2011 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mx.Rmd)
 
 [Upper Grande Ronde 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mx.Rmd)

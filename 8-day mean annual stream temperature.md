@@ -58,7 +58,13 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [South Fork Salmon 2014 8-day mean]()
 
-[Tucannon 2014 8-day mean]()
+[Tucannon 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Mean.Rmd)
+
+[Tucannon 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2012_Mn.Rmd)
+
+[Tucannon 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Mean.Rmd)
+
+[Tucannon 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd)
 
 [Upper Grande Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
 
