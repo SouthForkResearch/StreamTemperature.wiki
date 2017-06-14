@@ -60,11 +60,15 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Tucannon 2014 8-day mean]()
 
-[Upper Grand Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
+[Upper Grande Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
 
-[Upper Grand Ronde 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd)
+[Upper Grande Ronde 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd)
 
-[Upper Grand Ronde 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd)
+[Upper Grande Ronde 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd)
+
+[Upper Grande Ronde 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2014_Mn.Rmd)
+
+[Upper Grande Ronde 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Mn.Rmd)
 
 [Upper Salmon 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
 
