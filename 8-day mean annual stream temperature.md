@@ -122,6 +122,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [South Fork Salmon 2014 8-day mean](https://youtu.be/R52DSwgCXTA)
 
+[Tucannon 2012 8-day mean](https://youtu.be/F6rtlMezMK8)
+
 [Tucannon 2014 8-day mean](https://youtu.be/46KmlDw55cw)
 
 [Upper Grand Ronde 2011 8-day mean](https://youtu.be/dZ_T-5Hpyg4)
