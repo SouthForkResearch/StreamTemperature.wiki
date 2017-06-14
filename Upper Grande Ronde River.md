@@ -7,7 +7,7 @@
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
 | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mx.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mx.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mx.Rmd) |
-| [Video](https://youtu.be/dZ_T-5Hpyg4) | [--]() | [--]() | [Video](https://youtu.be/alP17lKt4fs) | [--]() | [--]() | [Video](https://youtu.be/QMgPnoHf4z8) | [--]() | [--]() |
+| [Video](https://youtu.be/dZ_T-5Hpyg4) | [--]() | [Video](https://youtu.be/VILHtoquAVI) | [Video](https://youtu.be/alP17lKt4fs) | [--]() | [--]() | [Video](https://youtu.be/QMgPnoHf4z8) | [--]() | [--]() |
 
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
