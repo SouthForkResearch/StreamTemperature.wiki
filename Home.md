@@ -50,13 +50,15 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [South Fork Salmon]()
 
-### [Upper Grand Ronde](https://github.com/SouthForkResearch/StreamTemperature/wiki/Upper-Grande-Ronde-River)
+### [Tucannon](https://github.com/SouthForkResearch/StreamTemperature/wiki/Tucannon-River)
 
-### [Upper Salmon]()
+### [Upper Grande Ronde](https://github.com/SouthForkResearch/StreamTemperature/wiki/Upper-Grande-Ronde-River)
+
+### [Upper Salmon](https://github.com/SouthForkResearch/StreamTemperature/wiki/Upper-Salmon-River)
 
 ### [Wenatchee](https://github.com/SouthForkResearch/StreamTemperature/wiki/Wenatchee-River)
 
-### [Yankee Fork]()
+### [Yankee Fork](https://github.com/SouthForkResearch/StreamTemperature/wiki/Yankee-Fork-River)
 
 ## Output by metric: 
 ### [8-day mean annual stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-mean-annual-stream-temperature)
