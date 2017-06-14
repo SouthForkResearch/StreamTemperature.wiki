@@ -64,6 +64,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Upper Grande Ronde 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Max.Rmd)
 
+[Upper Salmon 2011 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mx.Rmd)
+
+[Upper Salmon 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2012_Mx.Rmd)
+
 [Upper Salmon 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Mx.Rmd)
 
 [Wenatchee 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wenatchee.2011.max.7z)
@@ -101,6 +105,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Upper Grande Ronde 2011 8-day max](https://youtu.be/VILHtoquAVI)
 
 [Upper Grande Ronde 2015 8-day max](https://youtu.be/ECaGBz6C29k)
+
+[Upper Salmon 2011 8-day max](https://youtu.be/Lu5gHW-PgGE)
 
 [Upper Salmon 2013 8-day max](https://youtu.be/bURzxV5uv2c)
 
