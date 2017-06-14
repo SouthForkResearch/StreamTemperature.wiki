@@ -96,6 +96,8 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Upper Salmon 2013 8-day max](https://youtu.be/bURzxV5uv2c)
 
+[Wenatchee 2011 8-day max](https://youtu.be/ir-3d8qoYgs)
+
 [Wenatchee 2012 8-day max](https://youtu.be/nXUXA-8-50E)
 
 [Wenatchee 2013 8-day max](https://youtu.be/RMZFezAxALk)
