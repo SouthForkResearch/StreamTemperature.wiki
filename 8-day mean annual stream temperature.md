@@ -30,10 +30,12 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Asotin 
-+ 8-day mean: [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Asotin.2014.r.7z)
+Asotin: 
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd), [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd), [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)
++ 8-day max [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mx.Rmd)
 
-[Entiat 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z)
+Entiat:
++ 8-day mean [2012](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z), [2013]()
 
 [Entiat 2013 8-day mean](https://bitbucket.org/krismcn/work/raw/86d9f50051db0dff5d1a17d8df67aa9b4a70a5a0/LST.8day.processing.and.modeling.workflow.Mean.Ent.2013.r.7z)
 
