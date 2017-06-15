@@ -31,89 +31,63 @@ Although water temperature is important to stream biota, it’s difficult to col
 ## Code links
 
 Asotin: 
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd), [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd), [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)
-+ 8-day max [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mx.Rmd)
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)
 
 Entiat:
-+ 8-day mean [2012](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z), [2013]()
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2011_Mn.Rmd) [2012](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Mn.Rmd) [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Entiat.2014.7z)
 
-[Entiat 2013 8-day mean](https://bitbucket.org/krismcn/work/raw/86d9f50051db0dff5d1a17d8df67aa9b4a70a5a0/LST.8day.processing.and.modeling.workflow.Mean.Ent.2013.r.7z)
+John Day:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2011_Mn.Rmd)
 
-[Entiat 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Entiat.2014.7z)
+Lemhi:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2011_Mean.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Mn.Rmd) [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
 
-[John Day 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2011_Mn.Rmd)
+Methow:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Methow_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2014_Mn.Rmd)
 
-[Lemhi 2011 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2011.Mn.7z)
+Middle Fork Salmon / Panther Creek:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
 
-[Lemhi 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Mn.Rmd)
+Minam / Wallowa:
++ 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
 
-[Lemhi 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
+Pahsimeroi:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mn.Rmd)
 
-[Methow 2014 8-day mean]()
+South Fork Salmon:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2014_Mn.Rmd)
 
-[Middle Fork Salmon / Panther Creek 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Mn.Rmd)
+Tucannon:
++ 8-day mean[2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Mean.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd)
 
-[Middle Fork Salmon / Panther Creek 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2012_Mn.Rmd)
+Upper Grande Ronde:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2014_Mn.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Mn.Rmd)
 
-[Middle Fork Salmon / Panther Creek 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
+Upper Salmon:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
 
-[Minam / Wallowa 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd)
+Wenatchee:
++ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Mn.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Mn.Rmd)
 
-[Minam / Wallowa 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd)
-
-[Minam / Wallowa 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
-
-[Pahsimeroi 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2011_Mn.Rmd)
-
-[Pahsimeroi 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2012_Mn.Rmd)
-
-[Pahsimeroi 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mn.Rmd)
-
-[South Fork Salmon 2014 8-day mean]()
-
-[Tucannon 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Mean.Rmd)
-
-[Tucannon 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2012_Mn.Rmd)
-
-[Tucannon 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Mean.Rmd)
-
-[Tucannon 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd)
-
-[Upper Grande Ronde 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd)
-
-[Upper Grande Ronde 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd)
-
-[Upper Grande Ronde 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd)
-
-[Upper Grande Ronde 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2014_Mn.Rmd)
-
-[Upper Grande Ronde 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Mn.Rmd)
-
-[Upper Salomn 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
-
-[Upper Salmon 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
-
-[Wenatchee 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wen.2012.7z)
-
-[Wenatchee 2014 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Mn.Rmd)
+Yankee Fork:
++ 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
 
-[Asotin 2014 8-day mean](https://youtu.be/J-r2wpLOOto)
+Asotin:
++ 8-day mean [2014](https://youtu.be/J-r2wpLOOto)
 
-[Entiat 2013 8-day mean](https://youtu.be/wPxgtRKJeKM)
+Entiat:
++ 8-day mean [2013](https://youtu.be/wPxgtRKJeKM) [2014](https://youtu.be/cKzlwjw_GPE)
 
-[Entiat 2014 8-day mean](https://youtu.be/cKzlwjw_GPE)
+John Day:
++ 8-day mean [2011](https://youtu.be/74b9vfuovBY)
 
-[John Day 2011 8-day mean](https://youtu.be/74b9vfuovBY)
+John Day:
++ 8-day mean [2012](https://youtu.be/06tcy3AYqfA)
 
-[John Day 2012 8-day mean](https://youtu.be/06tcy3AYqfA)
-
-[Lemhi 2013 8-day mean](https://youtu.be/n7v0RHLrPag)
-
-[Lemhi 2014 8-day mean](https://youtu.be/9oipw7bnqa0)
-
-[Lemhi 2015 8-day mean](https://youtu.be/iPRtLA18k18)
+Lemhi:
++ 8-day mean [2013](https://youtu.be/n7v0RHLrPag) [2014](https://youtu.be/9oipw7bnqa0) [2015](https://youtu.be/iPRtLA18k18)
 
 [Methow 2012 8-day mean](https://youtu.be/IcyWtr_nhqc)
 
