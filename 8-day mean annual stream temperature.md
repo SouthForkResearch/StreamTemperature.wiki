@@ -48,6 +48,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Methow 2014 8-day mean]()
 
+[Middle Fork Salmon / Panther Creek 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Mn.Rmd)
+
+[Middle Fork Salmon / Panther Creek 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2012_Mn.Rmd)
+
 [Middle Fork Salmon / Panther Creek 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
 
 [Minam / Wallowa 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd)
