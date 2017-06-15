@@ -30,7 +30,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Asotin 2014 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Asotin.2014.r.7z)
+Asotin 8-day mean: [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Asotin.2014.r.7z)
 
 [Entiat 2012 8-day mean](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z)
 
