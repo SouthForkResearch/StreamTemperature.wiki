@@ -6,11 +6,11 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2011_Mean.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2011_Max.Rmd) | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2012_Max.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Mx.Rmd) |
+| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/n7v0RHLrPag) | [Video](https://youtu.be/MBnuEh4ySOM) | [Video]() |
 
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2015_Min.Rmd) | [Code]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/rvqm_ZGz5sc) | [Video]() |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2014_Mn.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2014_Max.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2015_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2015_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2015_Max.Rmd) |
+| [Video](https://youtu.be/9oipw7bnqa0) | [Video]() | [Video](https://youtu.be/N0bXl4Zn19E) | [Video]https://youtu.be/iPRtLA18k18() | [Video](https://youtu.be/rvqm_ZGz5sc) | [Video]() |
