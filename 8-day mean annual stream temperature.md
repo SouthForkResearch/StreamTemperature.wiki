@@ -60,6 +60,12 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 [Minam / Wallowa 2015 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
 
+[Pahsimeroi 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2011_Mn.Rmd)
+
+[Pahsimeroi 2012 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2012_Mn.Rmd)
+
+[Pahsimeroi 2013 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mn.Rmd)
+
 [South Fork Salmon 2014 8-day mean]()
 
 [Tucannon 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Mean.Rmd)
