@@ -89,7 +89,8 @@ John Day:
 Lemhi:
 + 8-day mean [2013](https://youtu.be/n7v0RHLrPag) [2014](https://youtu.be/9oipw7bnqa0) [2015](https://youtu.be/iPRtLA18k18)
 
-[Methow 2012 8-day mean](https://youtu.be/IcyWtr_nhqc)
+Methow:
++ 8-day mean [2012] (https://youtu.be/IcyWtr_nhqc)
 
 [Methow 2014 8-day mean](https://youtu.be/d9_zW20UnGk)
 

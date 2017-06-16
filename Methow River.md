@@ -1,4 +1,4 @@
-![Lem01.png]()
+![Met01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Met_2013_8D_Mn.png)
 
 ## **8-day models**
 
