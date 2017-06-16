@@ -90,7 +90,7 @@ Lemhi:
 + 8-day mean [2013](https://youtu.be/n7v0RHLrPag) [2014](https://youtu.be/9oipw7bnqa0) [2015](https://youtu.be/iPRtLA18k18)
 
 Methow:
-+ 8-day mean [2012] (https://youtu.be/IcyWtr_nhqc) [2013](https://youtu.be/IcyWtr_nhqc) [2014](https://youtu.be/d9_zW20UnGk)
++ 8-day mean [2012](https://youtu.be/IcyWtr_nhqc) [2013](https://youtu.be/IcyWtr_nhqc) [2014](https://youtu.be/d9_zW20UnGk)
 
 [Middle Fork Salmon/Panther Creek 2011 8-day mean](https://youtu.be/yXsZjUiMkHI)
 
