@@ -34,11 +34,11 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 | [**Asotin**](https://github.com/SouthForkResearch/StreamTemperature/wiki/Asotin-River)|   |   |   |
 ---| --- | ---| ---|
-|  2011|[Mean]()|[Min]()|[Max]()|
-|  2012|[Mean]()|[Min]()|[Max]()|
-| 2013|[Mean]()|[Min]()|[Max]()|
-| 2014|[Mean]()|[Min]()|[Max]()|
-| 2015|[Mean]()|[Min]()|[Max]()|
+| 2011|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd)|[--]()|[--]()|
+| 2012|[--]()|[--]()|[Max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2012_Mx.Rmd)|
+| 2013|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd)|[--]()|[--](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mx.Rmd)|
+| 2014|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)|[--]()|[--]()|
+| 2015|[--]()|[--]()|[--]()|
 
 |[**Entiat**]()|   |   |   |
 ---| --- | ---| ---|
