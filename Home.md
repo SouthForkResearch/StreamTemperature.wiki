@@ -33,10 +33,10 @@ Although water temperature is important to stream biota, it’s difficult to col
 ## Output by basin/year:
 
 ### [Asotin](https://github.com/SouthForkResearch/StreamTemperature/wiki/Asotin-River)
-|  |Mean|Min |Max |**2012**|  |   |**2013**|  |   | **2014** |   |   | **2015** |   |
-|2011|[Code]()|[Code]()|[Code]()
-|2012||Min|Max|Mean|Min|Max| Mean | Min | Max | Mean | Min | Max |
-|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() |
+|  |Mean|Min |Max |
+---| --- | ---| ---|
+|2011|[Code]()|[Code]()|[Code]()|
+|2012|
 
 ### [Entiat]()
 
