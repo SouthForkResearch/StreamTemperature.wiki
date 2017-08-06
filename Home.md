@@ -40,7 +40,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 | 2014|[Mean]()|[Min]()|[Max]()|
 | 2015|[Mean]()|[Min]()|[Max]()|
 
-### [Entiat]()
+### |[Entiat]()|
 ---| --- | ---| ---|
 | 2011 | [Mean]() | [Min]() | [Max]()|
 | 2012|[Mean]()|[Min]()|[Max]()|
@@ -48,7 +48,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 | 2014|[Mean]()|[Min]()|[Max]()|
 | 2015|[Mean]()|[Min]()|[Max]()|
 
-| [*John Day*]()| |   |   |
+| [***John Day***]()| |   |   |
 ---| --- | ---| ---|
 | 2011|[Mean]()|[Min]()|[Max]()|
 | 2012|[Mean]()|[Min]()|[Max]()|
