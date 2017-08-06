@@ -30,15 +30,21 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.
 
-## Output by basin:
+## Output by basin/year:
 
-### [Asotin]()
+### [Asotin](https://github.com/SouthForkResearch/StreamTemperature/wiki/Asotin-River)
+|   |**2011**|    |   |**2012**|   |   |**2013**|   | 
+---| --- | ---| ---| ---| ---| ---| ---| ---|
+|Mean|Min|Max|Mean|Min|Max|Mean|Min|Max|
+|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|[Code]()|
 
 ### [Entiat]()
 
 ### [John Day]()
 
 ### [Lemhi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lemhi-River)
+
+### [Lower Clearwater]()
 
 ### [Methow]()
 
