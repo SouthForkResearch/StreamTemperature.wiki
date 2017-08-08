@@ -31,10 +31,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Lemhi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Min.Rmd)
-
-[Lemhi 2015 8-day minimum]()
-
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Min.Rmd)
 
 [Mid-Salmon/Panther Creek 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Min.Rmd)
@@ -61,11 +57,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 
 ## Video links
-
-
-[Lemhi 2013 8-day minimum](https://youtu.be/MBnuEh4ySOM)
-
-[Lemhi 2015 8-day minimum](https://youtu.be/rvqm_ZGz5sc)
 
 [Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/Dra6DgtCCl4)
 

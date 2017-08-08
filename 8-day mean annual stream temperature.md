@@ -30,12 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-John Day:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2011_Mn.Rmd)
-
-Lemhi:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2011_Mean.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Mn.Rmd) [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2014.mn.7z)
-
 Methow:
 + 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Methow_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2014_Mn.Rmd)
 
@@ -67,9 +61,6 @@ Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
-
-Lemhi:
-+ 8-day mean [2013](https://youtu.be/n7v0RHLrPag) [2014](https://youtu.be/9oipw7bnqa0) [2015](https://youtu.be/iPRtLA18k18)
 
 Methow:
 + 8-day mean [2012](https://youtu.be/IcyWtr_nhqc) [2013](https://youtu.be/IcyWtr_nhqc) [2014](https://youtu.be/d9_zW20UnGk)

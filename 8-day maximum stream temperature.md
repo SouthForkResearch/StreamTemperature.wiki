@@ -32,8 +32,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Lemhi 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2011.max.7z)
-
 [Methow 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Methow.2011.max.7z)
 
 [Methow 2012 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Methow.2012.max.7z)
@@ -87,9 +85,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
 
 ## Video links
-
-
-[Lemhi 2014 8-day max](https://youtu.be/N0bXl4Zn19E)
 
 [Methow 2011 8-day max](https://youtu.be/goBgEqloqDA)
 
