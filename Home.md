@@ -30,31 +30,13 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.
 
-## Output by basin/year:
+## Output by basin:
 
-| [**Asotin**](https://github.com/SouthForkResearch/StreamTemperature/wiki/Asotin-River)|   |   |   |
----| --- | ---| ---|
-| 2011|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd)|[--]()|[--]()|
-| 2012|[--]()|[--]()|[Max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2012_Mx.Rmd)|
-| 2013|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd)|[--]()|[Max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mx.Rmd)|
-| 2014|[Mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)|[--]()|[--]()|
-| 2015|[--]()|[--]()|[--]()|
+### [Asotin](https://github.com/SouthForkResearch/StreamTemperature/wiki/Asotin-River)
 
-|[**Entiat**]()|   |   |   |
----| --- | ---| ---|
-| 2011|[Mean]()|[Min]()|[Max]()|
-| 2012|[Mean]()|[Min]()|[Max]()|
-| 2013|[Mean]()|[Min]()|[Max]()|
-| 2014|[Mean]()|[Min]()|[Max]()|
-| 2015|[Mean]()|[Min]()|[Max]()|
+### [Entiat](https://github.com/SouthForkResearch/StreamTemperature/wiki/Entiat-River)
 
-| [**John Day**]()| |   |   |
----| --- | ---| ---|
-| 2011|[Mean]()|[Min]()|[Max]()|
-| 2012|[Mean]()|[Min]()|[Max]()|
-| 2013|[Mean]()|[Min]()|[Max]()|
-| 2014|[Mean]()|[Min]()|[Max]()|
-| 2015|[Mean]()|[Min]()|[Max]()|
+### [John Day]()
 
 ### [Lemhi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lemhi-River)
 
