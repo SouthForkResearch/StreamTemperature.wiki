@@ -32,10 +32,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Asotin 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2012_Mx.Rmd)
-
-[Asotin 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mx.Rmd)
-
 [Lemhi 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Lemhi.2011.max.7z)
 
 [Methow 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Methow.2011.max.7z)
@@ -92,9 +88,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Video links
 
-[Asotin 2012 8-day max](https://youtu.be/gr4ZpUN42wA)
-
-[Asotin 2013 8-day max](https://youtu.be/YyJ0IgXiMCo)
 
 [Lemhi 2014 8-day max](https://youtu.be/N0bXl4Zn19E)
 
