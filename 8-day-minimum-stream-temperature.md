@@ -31,10 +31,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Mid-Salmon/Panther Creek 2011 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Min.Rmd)
-
-[Mid-Salmon/Panther Creek 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Min.Rmd)
-
 [Minam / Wallowa 2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Min.Rmd)
 
 [Minam / Wallowa 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Min.Rmd)
@@ -57,10 +53,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 
 ## Video links
-
-[Mid-Salmon/Panther Creek 2011 8-day minimum](https://youtu.be/Dra6DgtCCl4)
-
-[Mid-Salmon/Panther Creek 2013 8-day minimum](https://youtu.be/bfU0ZXRMF_Y)
 
 [Minam / Wallowa 2014 8-day minimum](https://youtu.be/m2R7gw6FEok)
 

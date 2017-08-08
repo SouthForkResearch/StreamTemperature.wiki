@@ -30,12 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Methow:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Methow_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Met_2014_Mn.Rmd)
-
-Middle Fork Salmon / Panther Creek:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Panth_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/MSal_Panther_2013_Mn.Rmd)
-
 Minam / Wallowa:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
 
@@ -63,13 +57,6 @@ Yankee Fork:
 ## Video links
 
 Methow:
-+ 8-day mean [2012](https://youtu.be/IcyWtr_nhqc) [2013](https://youtu.be/IcyWtr_nhqc) [2014](https://youtu.be/d9_zW20UnGk)
-
-[Middle Fork Salmon/Panther Creek 2011 8-day mean](https://youtu.be/yXsZjUiMkHI)
-
-[Middle Fork Salmon/Panther Creek 2012 8-day mean](https://youtu.be/fPkzTZsZSt4)
-
-[Middle Fork Salmon/Panther Creek 2013 8-day mean](https://youtu.be/2xUpNZF-1cU)
 
 [Minam / Wallowa 2013 8-day mean](https://youtu.be/vcort_rDefc)
 
