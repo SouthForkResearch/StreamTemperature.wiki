@@ -36,7 +36,7 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [Entiat](https://github.com/SouthForkResearch/StreamTemperature/wiki/Entiat-River)
 
-### [John Day]()
+### [John Day](https://github.com/SouthForkResearch/StreamTemperature/wiki/John-Day-River)
 
 ### [Lemhi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lemhi-River)
 
