@@ -1,4 +1,4 @@
-![027.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Aso_2013_8D_Max.png)
+![Aso.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Aso_2013_8D_Max.png)
 
 ## **8-day models**
 
