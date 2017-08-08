@@ -40,9 +40,9 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [Lemhi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lemhi-River)
 
-### [Lower Clearwater]()
+### [Lower Clearwater](https://github.com/SouthForkResearch/StreamTemperature/wiki/Lower-Clearwater-River)
 
-### [Methow]()
+### [Methow](https://github.com/SouthForkResearch/StreamTemperature/wiki/Methow-River)
 
 ### [Minam/Wallowa](https://github.com/SouthForkResearch/StreamTemperature/wiki/Minam-Wallowa-River)
 
