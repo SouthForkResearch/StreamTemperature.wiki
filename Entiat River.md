@@ -6,7 +6,7 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2011_Mn.Rmd) | [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Ent.12_13.r.7z) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Mn.Rmd) | [--]() | [--](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Max.Rmd) |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2011_Mn.Rmd) | [--]() | [--]() | [Code](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Ent.12_13.r.7z) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Mn.Rmd) | [--]() | [--](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Max.Rmd) |
 | [--]() | [--]() | [--]() | [--]() | [Video](https://youtu.be/7dP9w3ER-RM) | [--]() | [Video](https://youtu.be/wPxgtRKJeKM) | [Video](https://youtu.be/cm_fl0DarCQ) | [--]() |
 
 |   | **2014** |    |   | **2015** |   |
