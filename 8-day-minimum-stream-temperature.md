@@ -30,7 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 ![028.png](https://bitbucket.org/repo/nLkEab/images/356146598-028.png)
 
 ## Code links
-[Entiat 2012-2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Ent.12_13.r.7z)
 
 [Lemhi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Lemhi_2013_Min.Rmd)
 
@@ -63,11 +62,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Video links
 
-[Entiat winter 2012-2013 8-day minimum](https://youtu.be/7dP9w3ER-RM)
-
-[Entiat winter 2013-2014 8-day minimum](https://youtu.be/cm_fl0DarCQ)
-
-[Entiat winter 2014-2015 8-day minimum](https://youtu.be/SkZxtQmPidI)
 
 [Lemhi 2013 8-day minimum](https://youtu.be/MBnuEh4ySOM)
 

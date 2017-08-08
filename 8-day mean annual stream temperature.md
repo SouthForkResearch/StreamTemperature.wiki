@@ -30,12 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Asotin: 
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Aso_2014_Mn.Rmd)
-
-Entiat:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2011_Mn.Rmd) [2012](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Mn.Rmd) [2014](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Entiat.2014.7z)
-
 John Day:
 + 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2011_Mn.Rmd)
 
@@ -73,18 +67,6 @@ Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
-
-Asotin:
-+ 8-day mean [2014](https://youtu.be/J-r2wpLOOto)
-
-Entiat:
-+ 8-day mean [2013](https://youtu.be/wPxgtRKJeKM) [2014](https://youtu.be/cKzlwjw_GPE)
-
-John Day:
-+ 8-day mean [2011](https://youtu.be/74b9vfuovBY)
-
-John Day:
-+ 8-day mean [2012](https://youtu.be/06tcy3AYqfA)
 
 Lemhi:
 + 8-day mean [2013](https://youtu.be/n7v0RHLrPag) [2014](https://youtu.be/9oipw7bnqa0) [2015](https://youtu.be/iPRtLA18k18)
