@@ -28,32 +28,3 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.  For example:
 ![028.png](https://bitbucket.org/repo/nLkEab/images/356146598-028.png)
-
-## Code links
-
-[Wenatchee 2012 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Min.Rmd)
-
-[Wenatchee 2013-2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Wen.13_14.r.7z)
-
-[Wenatchee 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Min.Rmd)
-
-[Wenatchee 2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Min.Rmd)
-
-[Wenatchee 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Min.Rmd)
-
-
-## Video links
-
-[Wenatchee winter 2012-2013 8-day minimum](https://youtu.be/mKkabi8Getk)
-
-[Wenatchee winter 2013-2014 8-day minimum](https://youtu.be/oxW0jQVXUe0)
-
-[Wenatchee winter 2014-2015 8-day minimum](https://youtu.be/5M3g8Okyw9I)
-
-[Wenatchee 2012 8-day minimum](https://youtu.be/ARxLS7GEt80)
-
-[Wenatchee 2013 8-day minimum](https://youtu.be/mPhmGODRQVE)
-
-[Wenatchee 2014 8-day minimum](https://youtu.be/wvCwexZ8Ic8)
-
-[Wenatchee 2015 8-day minimum](https://youtu.be/zDbV8lyOtvc)

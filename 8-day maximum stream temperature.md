@@ -30,28 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 ![030.png](https://bitbucket.org/repo/nLkEab/images/1847414731-030.png)
 
 
-## Code links
-
-[Wenatchee 2011 8-day max](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Wenatchee.2011.max.7z)
-
-[Wenatchee 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Mx.Rmd)
-
-[Wenatchee 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Mx.Rmd)
-
-[Wenatchee 2014 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Max.Rmd)
-
-[Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
-
 ## Video links
-
-[Wenatchee 2011 8-day max](https://youtu.be/ir-3d8qoYgs)
-
-[Wenatchee 2012 8-day max](https://youtu.be/nXUXA-8-50E)
-
-[Wenatchee 2013 8-day max](https://youtu.be/RMZFezAxALk)
-
-[Wenatchee 2014 8-day max](https://youtu.be/wRkMQYe2ylo)
-
-[Wenatchee 2015 8-day max](https://youtu.be/Ke5frToXnxo)
 
 [Yankee Fork 2013 8-day max](https://youtu.be/M6YDZkOW13I)

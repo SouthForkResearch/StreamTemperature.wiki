@@ -30,14 +30,5 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Wenatchee:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2014_Mn.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Mn.Rmd)
-
 Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
-
-## Video links
-
-[Wenatchee 2012-2014 8-day mean](https://www.youtube.com/watch?v=ijJojnMEGTo)
-
-[Wenatchee 2014 8-day mean](https://youtu.be/KMBEbAKXNfE)
