@@ -31,7 +31,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Pahsimeroi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Min.Rmd)
 
 [Upper Grande Ronde 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd)
 
@@ -49,8 +48,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 
 ## Video links
-
-[Pahsimeroi 2013 8-day minimum](https://youtu.be/TYnN8E1AOA4)
 
 [Tucannon winter 2011-2012 8-day minimum](https://youtu.be/s--lN7yVXJA)
 

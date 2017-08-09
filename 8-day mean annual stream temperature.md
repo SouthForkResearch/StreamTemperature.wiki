@@ -30,12 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Minam / Wallowa:
-+ 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Mean.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Mn.Rmd)
-
-Pahsimeroi:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mn.Rmd)
-
 South Fork Salmon:
 + 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2014_Mn.Rmd)
 
@@ -55,20 +49,6 @@ Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
-
-Methow:
-
-[Minam / Wallowa 2013 8-day mean](https://youtu.be/vcort_rDefc)
-
-[Minam / Wallowa 2014 8-day mean](https://youtu.be/Umnocf6K23Q)
-
-[Minam / Wallowa 2015 8-day mean](https://youtu.be/ggb_lOpB1ak)
-
-[Pahsimeroi 2011 8-day mean](https://youtu.be/p_uF0140S30)
-
-[Pahsimeroi 2012 8-day mean](https://youtu.be/iXHY4sNHlmE)
-
-[Pahsimeroi 2013 8-day mean](https://youtu.be/3fBrq6oBa5M)
 
 [South Fork John Day 2014 8-day mean](https://youtu.be/5xidiANH6ec)
 
