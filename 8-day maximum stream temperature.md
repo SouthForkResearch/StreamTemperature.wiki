@@ -28,8 +28,3 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.  For example:
 ![030.png](https://bitbucket.org/repo/nLkEab/images/1847414731-030.png)
-
-
-## Video links
-
-[Yankee Fork 2013 8-day max](https://youtu.be/M6YDZkOW13I)

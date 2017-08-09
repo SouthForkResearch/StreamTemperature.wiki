@@ -27,8 +27,3 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.  For example:
 ![027.png](https://bitbucket.org/repo/nLkEab/images/4243587260-027.png)
-
-## Code links
-
-Yankee Fork:
-+ 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
