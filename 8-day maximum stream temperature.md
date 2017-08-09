@@ -32,10 +32,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Tucannon 2011 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Max.Rmd)
-
-[Tucannon 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Max.Rmd)
-
 [Upper Grande Ronde 2011 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mx.Rmd)
 
 [Upper Grande Ronde 2012 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mx.Rmd)
@@ -61,10 +57,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
 
 ## Video links
-
-[Tucannon 2011 8-day max](https://youtu.be/5EVBdzxrhaQ)
-
-[Tucannon 2013 8-day max](https://youtu.be/boG3SoCoovQ)
 
 [Upper Grande Ronde 2011 8-day max](https://youtu.be/VILHtoquAVI)
 
