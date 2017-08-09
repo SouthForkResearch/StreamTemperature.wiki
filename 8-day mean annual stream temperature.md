@@ -30,9 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-Upper Grande Ronde:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2011_Mn.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2014_Mn.Rmd) [2015](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Mn.Rmd)
-
 Upper Salmon:
 + 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2011_Mn.Rmd)
 
@@ -43,16 +40,6 @@ Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
-
-[Upper Grand Ronde 2011 8-day mean](https://youtu.be/dZ_T-5Hpyg4)
-
-[Upper Grand Ronde 2012 8-day mean](https://youtu.be/alP17lKt4fs)
-
-[Upper Grand Ronde 2013 8-day mean](https://youtu.be/QMgPnoHf4z8)
-
-[Upper Grand Ronde 2014 8-day mean](https://youtu.be/aS3R4lQj35s)
-
-[Upper Grand Ronde 2015 8-day mean](https://youtu.be/FcKvywOMpu4)
 
 [Upper Salmon 2011 8-day mean](https://youtu.be/Lu5gHW-PgGE)
 

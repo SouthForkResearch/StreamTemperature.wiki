@@ -31,9 +31,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-
-[Upper Grande Ronde 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd)
-
 [Upper Salmon 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/USal_2013_Min.Rmd)
 
 [Wenatchee 2012 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2012_Min.Rmd)
@@ -48,14 +45,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 
 ## Video links
-
-[Tucannon winter 2011-2012 8-day minimum](https://youtu.be/s--lN7yVXJA)
-
-[Tucannon winter 2012-2013 8-day minimum](https://youtu.be/SaI-p7zYzpk)
-
-[Tucannon winter 2013-2014 8-day minimum](https://youtu.be/qeY8Ld5HNP4)
-
-[Upper Grande Ronde 2015 8-day minimum](https://youtu.be/exTdpKQQ92s)
 
 [Upper Salmon 2013 8-day minimum](https://youtu.be/dbBucQe5Q4w)
 
