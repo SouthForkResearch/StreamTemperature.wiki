@@ -30,9 +30,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-South Fork Salmon:
-+ 8-day mean [2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2014_Mn.Rmd)
-
 Tucannon:
 + 8-day mean[2011](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2011_Mean.Rmd) [2012](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2012_Mn.Rmd) [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2013_Mean.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd)
 
@@ -49,10 +46,6 @@ Yankee Fork:
 + 8-day mean [2013](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) [2014](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2014_Mn.Rmd)
 
 ## Video links
-
-[South Fork John Day 2014 8-day mean](https://youtu.be/5xidiANH6ec)
-
-[South Fork Salmon 2014 8-day mean](https://youtu.be/R52DSwgCXTA)
 
 [Tucannon 2012 8-day mean](https://youtu.be/F6rtlMezMK8)
 
