@@ -31,10 +31,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Minam / Wallowa 2014 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Min.Rmd)
-
-[Minam / Wallowa 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Min.Rmd)
-
 [Pahsimeroi 2013 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Min.Rmd)
 
 [Upper Grande Ronde 2015 8-day minimum](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/UGR_2015_Min.Rmd)
@@ -53,10 +49,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 
 ## Video links
-
-[Minam / Wallowa 2014 8-day minimum](https://youtu.be/m2R7gw6FEok)
-
-[Minam / Wallowa 2015 8-day minimum](https://youtu.be/ou6iLsv9fNM)
 
 [Pahsimeroi 2013 8-day minimum](https://youtu.be/TYnN8E1AOA4)
 

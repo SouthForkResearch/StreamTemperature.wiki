@@ -32,10 +32,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ## Code links
 
-[Minam / Wallowa 2014 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2014_Max.Rmd)
-
-[Minam / Wallowa 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Minam_2015_Max.Rmd)
-
 [Pahsimeroi 2011 8-day mean](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2011_Mn.Rmd)
 
 [Pahsimeroi 2013 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Pahs_2013_Mx.Rmd)
@@ -75,10 +71,6 @@ Although water temperature is important to stream biota, it’s difficult to col
 [Wenatchee 2015 8-day max](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Wen_2015_Max.Rmd)
 
 ## Video links
-
-[Minam / Wallowa 2014 8-day max](https://youtu.be/bOLWPxgBd_s)
-
-[Minam / Wallowa 2015 8-day max](https://youtu.be/yKZ55TAJLhI)
 
 [Pahsimeroi 2011 8-day max](https://youtu.be/w_ZrnqvYHGw)
 
