@@ -46,11 +46,13 @@ Although water temperature is important to stream biota, it’s difficult to col
 
 ### [Minam/Wallowa](https://github.com/SouthForkResearch/StreamTemperature/wiki/Minam-Wallowa-River)
 
-### [Middle Fork Salmon/Panther Creek]()
+### [Middle Fork Salmon/Panther Creek](https://github.com/SouthForkResearch/StreamTemperature/wiki/Middle-Salmon---Panther-Creek)
 
-### [Pahsimeroi]()
+### [Pahsimeroi](https://github.com/SouthForkResearch/StreamTemperature/wiki/Pahsimeroi-River)
 
-### [South Fork Salmon]()
+### [Secesh](https://github.com/SouthForkResearch/StreamTemperature/wiki/Secesh-River)
+
+### [South Fork Salmon](https://github.com/SouthForkResearch/StreamTemperature/wiki/South-Fork-Salmon-River)
 
 ### [Tucannon](https://github.com/SouthForkResearch/StreamTemperature/wiki/Tucannon-River)
 
