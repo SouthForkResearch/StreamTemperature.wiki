@@ -1,5 +1,3 @@
-# **Model visualization tools**
-
 ## **Overview**
 We've developed a couple of visualization tools to use with the estimated stream temperature model output.  These tools are Shiny apps that compile R code into an HTML interface.  They can be run using [RStudio](https://www.rstudio.com/products/RStudio/) on your desktop, or through our web interface.  
 
