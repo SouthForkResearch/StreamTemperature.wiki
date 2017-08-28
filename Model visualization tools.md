@@ -12,6 +12,9 @@ There is a READ ME section at the top of the script that describes how to run it
 
 [Webpage implimentation]()
 
+## **Model prediction error for new sites visualizer**
+
+![App02.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/ErrorApp.png)
 
 
 
