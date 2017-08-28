@@ -10,11 +10,13 @@ The output includes a stream network, graph, and table.  The darker color on the
 
 There is a READ ME section at the top of the script that describes how to run it on your desktop
 
-[Webpage implimentation]()
+[Webpage implimentation](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
 
 ## **Model prediction error for new sites visualizer**
-
+This app lets you upload your daily temperature logger data for a basin. It then summarizes it for each 8-day periond, compares it to the estimated stream temperature model output, and then calculates the model estimation error at each logger site.  You can select the watershed and year.  The interface/output looks like this:
 ![App02.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/ErrorApp.png)
+The output includes a stream network, logger site points, and a table.  The network shows the summer mean temperture for the selected year.  The points are sized relative to the Root Mean Squared Error [RMSE] for that site.  The logger data doesn't need to include the entire year (RMSE is calculated for whatever time period the logger data includes).  The table shows the RMSE for each site.  Sites that are in the Site XY file, but not in the Logger data file for the selected year have "NA" RMSEs in the table.  
 
+[Download R code]()
 
 
