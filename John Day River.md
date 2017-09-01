@@ -12,5 +12,5 @@
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max |
-| [--]() | [--]() | [--]() | [--]() | [--]() | [--]() |
-| [--]() | [--]() | [--]() | [--]() | [--]() | [--]() |
+| [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2015_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2015_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/JD_2015_Max.Rmd) |
+| [--]() | [--]() | [--]() | [Video](https://youtu.be/GPlVOphfs0I) | [Video](https://youtu.be/Ys0TzDNBLCI) | [Video](https://youtu.be/YlGd4JrJve0) |
