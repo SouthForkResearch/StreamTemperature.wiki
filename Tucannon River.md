@@ -13,6 +13,6 @@
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max |
-| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd) | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2015_Mean.Rmd) | [--]() | [--]() |
-| [Data](https://www.dropbox.com/sh/idemc4xbi9fqhmp/AAC9dTAPksBKQpP00xqO5d8Fa?dl=0) | [--]() | [--]() | [Data](https://www.dropbox.com/sh/ptqwjs1en2ypn70/AABTdUcWd1rOuBOmFt5jQ_K5a?dl=0) | [--]() | [--]() |
-| [Video](https://youtu.be/46KmlDw55cw) | [--]() | [--]() | [Video](https://youtu.be/Uy802s8RHVo) | [--]() | [--]() |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2014_Mean.Rmd) | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2015_Mean.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Tuc_2015_Min.Rmd) | [--]() |
+| [Data](https://www.dropbox.com/sh/idemc4xbi9fqhmp/AAC9dTAPksBKQpP00xqO5d8Fa?dl=0) | [--]() | [--]() | [Data](https://www.dropbox.com/sh/ptqwjs1en2ypn70/AABTdUcWd1rOuBOmFt5jQ_K5a?dl=0) | [Data](https://www.dropbox.com/sh/8ceuclc0qon1m89/AAAq4YLhM_-oRGkcPCIoBQUya?dl=0) | [--]() |
+| [Video](https://youtu.be/46KmlDw55cw) | [--]() | [--]() | [Video](https://youtu.be/Uy802s8RHVo) | [Video](https://youtu.be/p2x74KxhrbM) | [--]() |
