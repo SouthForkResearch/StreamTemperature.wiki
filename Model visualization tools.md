@@ -3,7 +3,7 @@ We've developed a couple of visualization tools to use with the estimated stream
 
 ## **Exceedence Threshold Visualizer**
 This app lets you see the number of days in exceedence of a temperature threshold over a selected time period within a year.  You can select the watershed, year, temperture metric, time period, temperature threshold, and network extent.  The interface/output looks like this:
-![App01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Fishmetric.png)
+![App01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Fishmetric2.png)
 The output includes a stream network, graph, and table.  The darker color on the network indicates an increasing number of days above the temperature threshold for the chosen time period. The graph shows the basin-wide mean temperature for the chosen metric, with the time period and threshold indicated.  The table shows the percentage of total stream length in the network above the threshold.
 
 [Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/FishMetricsAppInProcess.r)
