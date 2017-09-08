@@ -10,7 +10,7 @@ The output includes a stream network, graph, and table.  The darker color on the
 
 There is a READ ME section at the top of the script that describes how to run it on your desktop.
 
-[Webpage implimentation](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
+[Webpage implementation](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
 
 ## **Model Prediction Error for New Sites Visualizer**
 If you have stream temperature logger data and you want to know how good the model estimates are at your sites, this app lets you upload your daily temperature logger data for a basin. It then summarizes it for each 8-day period, compares it to the estimated stream temperature, and then calculates the model estimation error at each logger site.  You can select the watershed and year.  The interface/output looks like this:
@@ -19,6 +19,6 @@ The output includes a stream network, logger site points, and a table.  The netw
 
 [Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/ErrorApp/ErrorApp.R)
 
-[Webpage implimentation](https://streamtemperature.shinyapps.io/site_model_error/)
+[Webpage implementation](https://streamtemperature.shinyapps.io/site_model_error/)
 
 
