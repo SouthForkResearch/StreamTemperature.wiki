@@ -6,7 +6,7 @@ This app lets you see the number of days in exceedence of a temperature threshol
 ![App01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Fishmetric2.png)
 The output includes a stream network, graph, and table.  The darker color on the network indicates an increasing number of days above the temperature threshold for the chosen time period. The graph shows the basin-wide mean temperature for the chosen metric, with the time period and threshold indicated.  The table shows the percentage of total stream length in the network above the threshold.
 
-It's easiest to use the [online tool].(https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
+It's easiest to use the [online tool](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
 
 If you prefer to run it on your desktop: 
 [Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/FishMetricsAppInProcess.r)
