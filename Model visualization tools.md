@@ -5,12 +5,13 @@ We've developed a couple of visualization tools to use with the estimated stream
 This app lets you see the number of days in exceedence of a temperature threshold over a selected time period within a year.  You can select the watershed, year, temperture metric, time period, temperature threshold, and network extent.  The interface/output looks like this:
 ![App01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Fishmetric2.png)
 The output includes a stream network, graph, and table.  The darker color on the network indicates an increasing number of days above the temperature threshold for the chosen time period. The graph shows the basin-wide mean temperature for the chosen metric, with the time period and threshold indicated.  The table shows the percentage of total stream length in the network above the threshold.
+It's easiest to use the online tool:
+[Webpage implementation](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
 
+If you prefer to run it on your desktop:
 [Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/FishMetricsAppInProcess.r)
 
-There is a READ ME section at the top of the script that describes how to run it on your desktop.
-
-[Webpage implementation](https://streamtemperature.shinyapps.io/temperature_exceedence_metrics/)
+There is a READ ME section at the top of the script that describes how to run it.
 
 ## **Model Prediction Error for New Sites Visualizer**
 If you have stream temperature logger data and you want to know how good the model estimates are at your sites, this app lets you upload your daily temperature logger data for a basin. It then summarizes it for each 8-day period, compares it to the estimated stream temperature, and then calculates the model estimation error at each logger site.  You can select the watershed and year.  The interface/output looks like this:
