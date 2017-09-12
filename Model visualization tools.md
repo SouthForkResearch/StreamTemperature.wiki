@@ -19,8 +19,8 @@ If you have stream temperature logger data and you want to know how good the mod
 ![App02.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/ErrorApp.png)
 The output includes a stream network, logger site points, and a table.  The network uses the summer mean temperature for the selected year as a color ramp.  The points are sized relative to the Root Mean Squared Error [RMSE] for that site.  The logger data doesn't need to include the entire year (RMSE is calculated for whatever time period the logger data includes).  The table shows the RMSE for each site.  Sites that are in the Site XY file, but not in the Logger Data file for the selected year have "NA" RMSEs in the table.  
 
-[Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/ErrorApp/ErrorApp.R)
+Online tool: [Webpage implementation](https://streamtemperature.shinyapps.io/site_model_error/)
 
-[Webpage implementation](https://streamtemperature.shinyapps.io/site_model_error/)
+If you prefer to run it on your desktop: [Download R code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Shiny/ErrorApp/ErrorApp.R)
 
 
