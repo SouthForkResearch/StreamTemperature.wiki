@@ -1,6 +1,6 @@
 ## **Overview**
 
-Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate 8-day minimum stream temperature for every confluence-to-confluence reach in select Interior Columbia River Basin [ICRB] watersheds.  8-day summaries of hourly water temperature data from stream temperature loggers are used as daily model response metrics and for model parameterization and validation. Current models use LST, Julian day, and elevation as predictor variables and water temperature as the response variable, and are split by season based on the annual minumum temperature within the winter season. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data.  (McNyset et al. 2015)
+Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate 8-day minimum stream temperature for every confluence-to-confluence reach in select Interior Columbia River Basin [ICRB] watersheds.  8-day summaries of hourly water temperature data from stream temperature loggers are used as daily model response metrics and for model parameterization and validation. Current models use LST, Julian day, elevation, and discharge at the mouth as predictor variables and water temperature as the response variable, and are split by season based on the annual minumum temperature within the winter season. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data.  (McNyset et al. 2015)
  
 ## **Pre-Processing**
 
@@ -27,4 +27,4 @@ Although water temperature is important to stream biota, it’s difficult to col
 +    Prediction error at each site/day as .csv table, .dbf table, and point shapefile
 +    Animation of temperature estimates and error rates on the network, and annual basin mean profile (as mpeg)
 +    Image of the the above for each time step.  For example:
-![028.png](https://bitbucket.org/repo/nLkEab/images/356146598-028.png)
+![028.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Lem_2015_8D_Min.png)
