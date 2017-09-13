@@ -7,7 +7,7 @@
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
 | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) | [--]() | [--]() | [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) | [--]() | [--]() |
-| [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() |
+| [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/6pdu7opx88ddkl6/AACM5232WX5IcYyzxbx5cANEa?dl=0) | [--]() | [--]() |
 | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() |
 
 |   | **2014** |    |   | **2015** |   |
