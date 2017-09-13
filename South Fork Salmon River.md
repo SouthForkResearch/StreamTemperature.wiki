@@ -6,9 +6,9 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2012_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2012_Min.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) | [--]() | [--]() |
-| [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/laheosovzijbl8v/AAAv4QgVQPKKDOBLwn880kRTa?dl=0) | [Data](https://www.dropbox.com/sh/xrtoqz0l89lpp47/AAA3WLs8s2f2Jpl2Eq12ysRSa?dl=0) | [--]() | [Data](https://www.dropbox.com/sh/6pdu7opx88ddkl6/AACM5232WX5IcYyzxbx5cANEa?dl=0) | [--]() | [--]() |
-| [--]() | [--]() | [--]() | [Video](https://youtu.be/1x9W7XLsDJU) | [Video](https://youtu.be/3sbY3Ohantw) | [--]() | [--]() | [--]() | [--]() |
+| [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2011_Mn.Rmd) | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2012_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2012_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2012_Max.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFS_2013_Mn.Rmd) | [--]() | [--]() |
+| [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/laheosovzijbl8v/AAAv4QgVQPKKDOBLwn880kRTa?dl=0) | [Data](https://www.dropbox.com/sh/xrtoqz0l89lpp47/AAA3WLs8s2f2Jpl2Eq12ysRSa?dl=0) | [Data](https://www.dropbox.com/sh/bxumhgwl3jmc137/AADvuIaBNBMaUxW5ry-FhAbha?dl=0) | [Data](https://www.dropbox.com/sh/6pdu7opx88ddkl6/AACM5232WX5IcYyzxbx5cANEa?dl=0) | [--]() | [--]() |
+| [--]() | [--]() | [--]() | [Video](https://youtu.be/1x9W7XLsDJU) | [Video](https://youtu.be/3sbY3Ohantw) | [Video](https://youtu.be/RUrIDNOdiaU) | [--]() | [--]() | [--]() |
 
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
