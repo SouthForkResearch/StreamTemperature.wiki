@@ -6,7 +6,7 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [--]() | [--]() | [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2012_Mx.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Max.Rmd) |
+| [--]() | [--]() | [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2012_Mx.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/YF_2013_Max.Rmd) |
 | [--]() | [--]() | [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/1ac8t9wn5hrfljv/AAC9_nilvwA77Gw2ADWHb27Ta?dl=0) | [Data](https://www.dropbox.com/sh/935bfr5crqosngl/AADfjqazjK1A13hX-2QyWON7a?dl=0) | [Data](https://www.dropbox.com/sh/xujgnqeaz7sv5r7/AAB5C6HHPq6rNMxBRe0tOQ74a?dl=0) | [Data](https://www.dropbox.com/sh/00nydd4m4vnpefv/AACR5egFXeXYw97t_oWOY7f5a?dl=0) |
 | [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [Video](https://youtu.be/dWmKhC7aQIo) | [Video](https://youtu.be/ig-kDzUK-wY) | [Video](https://youtu.be/M6YDZkOW13I) |
 
