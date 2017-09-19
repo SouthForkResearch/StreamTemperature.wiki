@@ -7,7 +7,7 @@
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
 | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2011_Mn.Rmd) | [--]() | [--]() | [Code](https://bitbucket.org/krismcn/work/downloads/LST.8day.processing.and.modeling.workflow.Ent.2012.7z) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Locked/LST.8day.processing.and.modeling.winter.Min.Ent.12_13.r.7z) | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/Ent_2013_Max.Rmd) |
-| [--]() | [--]() | [--]() | | [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/29wvyr5lkg4tp66/AACUIVWbzNYqBVxR0veksCZta?dl=0) | [Data](https://www.dropbox.com/sh/l9xlduwx02jpc7c/AABV8lkSHZiDu5r-v9-fd6fFa?dl=0) | [Data](https://www.dropbox.com/sh/2uk9ufcy33tpbvw/AAC-NJDOAabSfaxGfQb7znSsa?dl=0) |
+| [--]() | [--]() | [--]() | [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/29wvyr5lkg4tp66/AACUIVWbzNYqBVxR0veksCZta?dl=0) | [Data](https://www.dropbox.com/sh/l9xlduwx02jpc7c/AABV8lkSHZiDu5r-v9-fd6fFa?dl=0) | [Data](https://www.dropbox.com/sh/2uk9ufcy33tpbvw/AAC-NJDOAabSfaxGfQb7znSsa?dl=0) |
 | [--]() | [--]() | [--]() | [--]() | [Video](https://youtu.be/7dP9w3ER-RM) | [--]() | [Video](https://youtu.be/wPxgtRKJeKM) | [Video](https://youtu.be/_6-08vhF2Xs) | [Video](https://youtu.be/mwS-TFVxIcA) |
 
 |   | **2014** |    |   | **2015** |   |
