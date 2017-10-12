@@ -6,9 +6,9 @@
 |   | **2011** |    |   | **2012** |   |   | **2013** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
 | Mean | Min | Max | Mean | Min | Max | Mean | Min | Max |
-| [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() | [Code]() |
+| [--]() | [--]() | [--]() | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2012_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2012_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2012_Mx.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2013_Mn.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2013_Min.Rmd) | [Code](https://github.com/SouthForkResearch/StreamTemperature/blob/master/Notebooks/SFJD_2013_Mx.Rmd) |
 | [--]() | [--]() | [--]() | [Data](https://www.dropbox.com/sh/1qv3mb2zey74j42/AABJ8J8N7ewkOokzMI1qrbgga?dl=0) | [Data](https://www.dropbox.com/sh/tfvwj8tvbq53na7/AABzhvnmua3G6eal_5DBFQLra?dl=0) | [Data](https://www.dropbox.com/sh/7gp00gvpwctsva0/AAC7xSiX1d--15VketXe-Fhoa?dl=0) | [Data](https://www.dropbox.com/sh/ebuzpwu4iy7vuc0/AABdWgM3s2xdYAadGYlnfcTba?dl=0) | [Data](https://www.dropbox.com/sh/zeh10xv0yq2ujhr/AAATEzJTNRLEWCp5nw_W8NX2a?dl=0) | [Data](https://www.dropbox.com/sh/0rrejnq0lkxblgq/AAB_9d_Pd4v4hgyNDr2LGBCXa?dl=0) |
-| [Video]() | [Video]() | [Video]() | [Video](https://youtu.be/jucIxbcqitU) | [Video](https://youtu.be/pdIjjuihZYY) | [Video](https://youtu.be/5u_IEzAVt2c) | [Video](https://youtu.be/1Brn--GsAdA) | [Video](https://youtu.be/zo6z4TnHGjo) | [Video](https://youtu.be/kzIdxOEnyIY) |
+| [--]() | [--]() | [--]() | [Video](https://youtu.be/jucIxbcqitU) | [Video](https://youtu.be/pdIjjuihZYY) | [Video](https://youtu.be/5u_IEzAVt2c) | [Video](https://youtu.be/1Brn--GsAdA) | [Video](https://youtu.be/zo6z4TnHGjo) | [Video](https://youtu.be/kzIdxOEnyIY) |
 
 |   | **2014** |    |   | **2015** |   |
 ---| --- | ---| ---| ---| ---|
