@@ -3,7 +3,7 @@ This repository includes R code used to model stream temperature in watersheds i
 ![ICRB1.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/ICRB_basins.png)
 ## **Overview**
 
-Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate stream temperature for every confluence-to-confluence reach in Interior Columbia River Basin [ICRB] watersheds. Summaries of hourly water temperature data from stream temperature loggers are used as response metrics and for model parameterization and validation. Current models use LST, Julian day, and elevation as predictor variables and water temperature as the response variable, and are split by year and season based on the annual maximum temperature within the year. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data. [McNyset et al. 2015](https://doi.org/10.3390/w7126660)
+Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion.  We use remotely-sensed Land Surface Temperature [LST] data from the MODIS platform to estimate stream temperature for every confluence-to-confluence reach in Interior Columbia River Basin [ICRB] watersheds. Summaries of hourly water temperature data from stream temperature loggers are used as response metrics and for model parameterization and validation. Current models use LST, Julian day, discharge, and elevation as predictor variables and water temperature as the response variable, and are split by year and season based on the annual maximum temperature within the year. This approach generates robust estimates of stream temperature through time for broad spatial regions for which there is only spatially and temporally patchy observational data. [McNyset et al. 2015](https://doi.org/10.3390/w7126660)
 
 Model inputs/outputs are described below. Links to code, data, and model output for the basins we have included thus far can be found on each basin's wiki page (links below, or on the sidebar --->). 
 
@@ -74,5 +74,7 @@ We've developed some [model output visualization tools](https://github.com/South
 ### [8-day minimum stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-minimum-stream-temperature)
 
 ### [8-day maximum stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-maximum-stream-temperature)
+
+### [Potential stream temperature under vegetation restoration](https://github.com/SouthForkResearch/StreamTemperature/wiki/Potential-stream-temperature)
 
 #### Contact Kris McNyset at kris -at- southforkresearch.org
