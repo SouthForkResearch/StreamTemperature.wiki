@@ -1,3 +1,6 @@
+
+![030.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Ent_cur_pot_2015.png)
+
 ## **Overview**
 Resource managers are interested in the effects anthropogenic changes to the landscape have on stream temperature.  Riparian vegetation is one of the many drivers of stream water temperature.  Shading provides a mechanism for cooling and maintaining stream temperatures along a network. Riparian vegetation has been subject to centuries of modification and therefor has restoration potential.  It would be helpful to have some estimate of the expected change in stream temperature under vegetation restoration conditions.   To this end, we modeled stream temperature under current vegetation conditions, and then projected those models into potential conditions under restoration. Simple linear regressions of temp ~ veg height were used to estimate the potential stream temperature when the regressions were significant (p <0.05).
 
@@ -12,5 +15,5 @@ Resource managers are interested in the effects anthropogenic changes to the lan
 ## **Output**
 +    Actual and potential summer mean max, max max, mean mean, and max mean stream temperature for every reach in the fish-bearing network as a .csv table and network shapefile.
 
-Example output:
-![030.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Ent_cur_pot_2015.png)
+
+
