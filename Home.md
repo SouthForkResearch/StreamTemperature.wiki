@@ -75,6 +75,6 @@ We've developed some [model output visualization tools](https://github.com/South
 
 ### [8-day maximum stream temperature](https://github.com/SouthForkResearch/StreamTemperature/wiki/8-day-maximum-stream-temperature)
 
-### [Potential stream temperature under vegetation restoration](https://github.com/SouthForkResearch/StreamTemperature/wiki/Potential-stream-temperature)
+### [Summer mean and max potential stream temperature under vegetation restoration](https://github.com/SouthForkResearch/StreamTemperature/wiki/Potential-stream-temperature)
 
 #### Contact Kris McNyset at kris -at- southforkresearch.org
