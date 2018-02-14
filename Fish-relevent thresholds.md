@@ -4,4 +4,4 @@ Stream temperature is all well and good in the abstract, but we're really intere
 We included 3 threshold metrics: Chinook summer spawning & holding (1 July - 30 Sept), Chinook juvenile rearing (10 June - 15 Oct), and steelhead spawning (1 Mar - 15 July).  For each metric in each watershed there's an animation of changing habitat availability through time, graph stills of the percent habital stream length, and a summary table. 
 
 For example, in the Tucannon:
-![Thresh01.mpeg](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Tuc_Chinook_20.mpeg)
+![Thresh01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Tuc_CHNK_18_still2.png)
