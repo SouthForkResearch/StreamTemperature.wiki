@@ -1,7 +1,7 @@
 ## **Overview**
 Stream temperature is all well and good in the abstract, but we're really interested in it because it is important in the life cycle of salmon and trout. Temperatures above or below species-specific thresholds during key developmental periods can limit the amount (or quality) of available habitat across the year.  We developed visualizations of these thresholds through time and across space to provide a comprehensive picture of these habitat constraints in Interior Columbia River basin watersheds.    
 
-We include 3 threshold metrics: Chinook summer spawning & holding (1 July - 30 Sept), Chinook juvenile rearing (10 June - 15 Oct), and steelhead spawning (1 Mar - 15 July).  For each metric in each watershed there's an animation of changing habitat availability through time, graph stills of the percent habitable stream length, and a summary table. 
+We include 3 threshold metrics: Chinook summer spawning & holding (1 July - 30 Sept), Chinook juvenile rearing (10 June - 15 Oct), and steelhead spawning (1 Feb - 15 July).  For each metric in each watershed there's an animation of changing habitat availability through time, graph stills of the percent habitable stream length, and a summary table. 
 
 For example, in the Tucannon:
 ![Thresh01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Tuc_CHNK_18_still.png)
@@ -22,9 +22,9 @@ Links to videos and output of images, graphs, and tables for all the included ba
 | **Asotin** |    | **Entiat** |    | **John Day** |   |
 ---| --- | ---| ---| ---| ---|
 |[All Output](https://www.dropbox.com/sh/xln4q1r85asudmr/AAAdNm1F-N-8vIWjxQ16zDmka?dl=0) |  |[All Output](https://www.dropbox.com/sh/lguc1b21xyjw7uk/AAAiddtY_Q2tff0AdM9TsbGka?dl=0) |  |[All Output](https://www.dropbox.com/sh/ysp5retosdc6cy9/AAC9neJj5rKSr0t9Gok3GlC0a?dl=0) |  |
-| 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
-| 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
-| 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
+| 18°C Chinook | [video](https://youtu.be/VYiQlv89wHQ) | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
+| 20°C Chinook | [video](https://youtu.be/qJmxNFVC6nk) | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
+| 2-4°C Steelhead | [video](https://youtu.be/hB0lP_1nEZg) | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
 
 | **Methow** |    | **Lemhi** |    | **Secesh** |   |
 ---| --- | ---| ---| ---| ---|
