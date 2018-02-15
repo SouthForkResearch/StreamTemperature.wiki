@@ -6,7 +6,6 @@ We include 3 threshold metrics: Chinook summer spawning & holding (1 July - 30 S
 For example, in the Tucannon:
 ![Thresh01.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Tuc_CHNK_18_still.png)
 This is an image from the full 2011-2016 animation.  It shows Chinook extent in the Tucannon River, and what parts of that extent have an estimated 8-day mean max temperature above/below 18°C for the 8-day period starting Julian Day 193 (July 12th), 2015.  The inset graph shows the percentage of stream length in the Chinook extent below 18°C across all years. 
-Clicking this image will take you to the full time series animation:
 
 [LInk to the time series video](https://youtu.be/9977s275GRc)
 
