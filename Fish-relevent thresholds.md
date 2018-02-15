@@ -8,7 +8,7 @@ For example, in the Tucannon:
 This is an image from the full 2011-2016 animation.  It shows Chinook extent in the Tucannon River, and what parts of that extent have an estimated 8-day mean max temperature above/below 18°C for the 8-day period starting Julian Day 193 (July 12th), 2015.  The inset graph shows the percentage of stream length in the Chinook extent below 18°C across all years. 
 Clicking this image will take you to the full time series animation:
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9977s275GRc/0.jpg)](https://youtu.be/9977s275GRc)
+[LInk to the time series video](https://youtu.be/9977s275GRc)
 
 Juvenile rearing Chinook in the Tucannon have a slightly higher temperature threshold of 20°C.  Using that threshold on the same day in the same network looks like this:
 ![Thresh02.png](https://github.com/SouthForkResearch/StreamTemperature/blob/master/images/Tuc_CHNK_20_still.png)
@@ -22,14 +22,14 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **Asotin** |    | **Entiat** |    | **John Day** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[All Output](https://www.dropbox.com/sh/a579nficdgn2u08/AADCtOr2iJf3Lip6OWyPXSR5a?dl=0) |  |[---]() |  |
+|[---]() |  |[All Output](https://www.dropbox.com/sh/lguc1b21xyjw7uk/AAAiddtY_Q2tff0AdM9TsbGka?dl=0) |  |[All Output](https://www.dropbox.com/sh/ysp5retosdc6cy9/AAC9neJj5rKSr0t9Gok3GlC0a?dl=0) |  |
 | 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
 | 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
 | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
 
 | **Methow** |    | **Lemhi** |    | **Secesh** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[---]() |  |[---]() |  |
+|[---]() |  |[All Output](https://www.dropbox.com/sh/kwdcib5snp9fxhd/AADGcXma1bsdoo6ikwHLDY-fa?dl=0) |  |[---]() |  |
 | 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
 | 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
 | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
@@ -37,7 +37,7 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **South Fork Salmon** |    | **Tucannon** |    | **Upper Grand Ronde** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[---]() |  |[---]() |  |
+|[---]() |  |[All Output](https://www.dropbox.com/sh/hjhyzd1yqb1olsw/AADALQIyRe2IwCCo9iOEZWbEa?dl=0) |  |[---]() |  |
 | 18°C Chinook | [---]() | 18°C Chinook | [video](https://youtu.be/9977s275GRc) | 18°C Chinook | [---]() |
 | 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
 | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
@@ -46,7 +46,7 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **Upper Salmon** |    | **Wenatchee** |    | **Yankee Fork** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[---]() |  |[---]() |  |
+|[All Output](https://www.dropbox.com/sh/d00iatf2ye2udcu/AAAmS_Bo-EoRTp-uZRiuZaMla?dl=0) |  |[All Output](https://www.dropbox.com/sh/gs8eh8h98sbkof3/AABeu2uP_n1B_qJ99L0tKwXwa?dl=0) |  |[---]() |  |
 | 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
 | 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
 | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
