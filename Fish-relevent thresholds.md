@@ -20,11 +20,11 @@ Both the percent stream length for both the 2°C and 4°C thresholds are display
 
 Links to videos and output of images, graphs, and tables for all the included basins:
 
-| **Asotin** | [All Output]()    | **Entiat** |    | **John Day** |   |
+| ## Asotin | [All Output]()    | **Entiat** |    | **John Day** |   |
 ---| --- | ---| ---| ---| ---|
 | 18°C Chinook | [Video]() | 18°C Chinook | [Video]() | 18°C Chinook | [Video]() |
 | 20°C Chinook | [Video]() | 20°C Chinook | [Video]() | 20°C Chinook | [Video]() |
-| 20°C Chinook | [Video]() | 20°C Chinook | [Video]() | 20°C Chinook | [Video]() |
+| 2-4°C Steelhead | [Video]() | 2-4°C Steelhead | [Video]() | 2-4°C Steelhead | [Video]() |
 
 |   | **Lemhi** |    |   | **Methow** |   |   | **Secesh** |   | 
 ---| --- | ---| ---| ---| ---| ---| ---| ---|
