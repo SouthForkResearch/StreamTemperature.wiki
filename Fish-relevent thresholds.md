@@ -22,7 +22,7 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **Asotin** |    | **Entiat** |    | **John Day** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[All Output](https://www.dropbox.com/sh/lguc1b21xyjw7uk/AAAiddtY_Q2tff0AdM9TsbGka?dl=0) |  |[All Output](https://www.dropbox.com/sh/ysp5retosdc6cy9/AAC9neJj5rKSr0t9Gok3GlC0a?dl=0) |  |
+|[All Output](https://www.dropbox.com/sh/xln4q1r85asudmr/AAAdNm1F-N-8vIWjxQ16zDmka?dl=0) |  |[All Output](https://www.dropbox.com/sh/lguc1b21xyjw7uk/AAAiddtY_Q2tff0AdM9TsbGka?dl=0) |  |[All Output](https://www.dropbox.com/sh/ysp5retosdc6cy9/AAC9neJj5rKSr0t9Gok3GlC0a?dl=0) |  |
 | 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
 | 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
 | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
