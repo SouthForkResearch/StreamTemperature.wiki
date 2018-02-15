@@ -22,25 +22,32 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **Asotin** |    | **Entiat** |    | **John Day** |   |
 ---| --- | ---| ---| ---| ---|
-|[All Output]() |  |[All Output]() |  |[All Output]() |  |
-| 18°C Chinook | [Video]() | 18°C Chinook | [Video]() | 18°C Chinook | [Video]() |
-| 20°C Chinook | [Video]() | 20°C Chinook | [Video]() | 20°C Chinook | [Video]() |
-| 2-4°C Steelhead | [Video]() | 2-4°C Steelhead | [Video]() | 2-4°C Steelhead | [Video]() |
+|[---]() |  |[All Output](https://www.dropbox.com/sh/a579nficdgn2u08/AADCtOr2iJf3Lip6OWyPXSR5a?dl=0) |  |[---]() |  |
+| 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
+| 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
+| 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
 
-|   | **Lemhi** |    |   | **Methow** |   |   | **Secesh** |   | 
----| --- | ---| ---| ---| ---| ---| ---| ---|
-| 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead |
-| [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
+| **Methow** |    | **Lemhi** |    | **Secesh** |   |
+---| --- | ---| ---| ---| ---|
+|[---]() |  |[---]() |  |[---]() |  |
+| 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
+| 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
+| 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
 
-|   | **South Fork Salmon** |    |   | **Tucannon** |   |   | **Upper Grand Ronde** |   | 
----| --- | ---| ---| ---| ---| ---| ---| ---|
-| 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead |
-| [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
 
-|   | **Upper Salmon** |    |   | **Wenatchee** |   |   | **Yankee Fork** |   | 
----| --- | ---| ---| ---| ---| ---| ---| ---|
-| 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead | 18°C Chinook | 20°C Chinook | 2-4°C Steelhead |
-| [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() | [Output]() |
-| [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() | [Video]() |
+| **South Fork Salmon** |    | **Tucannon** |    | **Upper Grand Ronde** |   |
+---| --- | ---| ---| ---| ---|
+|[---]() |  |[---]() |  |[---]() |  |
+| 18°C Chinook | [---]() | 18°C Chinook | [video](https://youtu.be/9977s275GRc) | 18°C Chinook | [---]() |
+| 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
+| 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
+
+
+
+| **Upper Salmon** |    | **Wenatchee** |    | **Yankee Fork** |   |
+---| --- | ---| ---| ---| ---|
+|[---]() |  |[---]() |  |[---]() |  |
+| 18°C Chinook | [---]() | 18°C Chinook | [---]() | 18°C Chinook | [---]() |
+| 20°C Chinook | [---]() | 20°C Chinook | [---]() | 20°C Chinook | [---]() |
+| 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() | 2-4°C Steelhead | [---]() |
+
