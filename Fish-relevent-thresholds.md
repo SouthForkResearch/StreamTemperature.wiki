@@ -46,7 +46,7 @@ Links to videos and output of images, graphs, and tables for all the included ba
 | **Upper Salmon** |    | **Wenatchee** |    | **Yankee Fork** |   |
 ---| --- | ---| ---| ---| ---|
 |[All Output](https://www.dropbox.com/sh/d00iatf2ye2udcu/AAAmS_Bo-EoRTp-uZRiuZaMla?dl=0) |  |[All Output](https://www.dropbox.com/sh/gs8eh8h98sbkof3/AABeu2uP_n1B_qJ99L0tKwXwa?dl=0) |  |[---]() |  |
-| 18°C Chinook |  | 18°C Chinook |  | 18°C Chinook |  |
-| 20°C Chinook |  | 20°C Chinook |  | 20°C Chinook |  |
-| 2-4°C Steelhead |  | 2-4°C Steelhead |  | 2-4°C Steelhead |  |
+| 18°C Chinook |  | [18°C Chinook video](https://youtu.be/N0ErL5IF02s) |  | 18°C Chinook |  |
+| 20°C Chinook |  | [20°C Chinook video](https://youtu.be/seU7DvTV_tw) |  | 20°C Chinook |  |
+| 2-4°C Steelhead |  | [2-4°C Steelhead video](https://youtu.be/2aBRseCmH14) |  | 2-4°C Steelhead |  |
 
