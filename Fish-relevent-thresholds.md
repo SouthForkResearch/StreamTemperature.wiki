@@ -29,9 +29,9 @@ Links to videos and output of images, graphs, and tables for all the included ba
 | **Methow** |    | **Lemhi** |    | **Secesh** |   |
 ---| --- | ---| ---| ---| ---|
 |[---]() |  |[All Output](https://www.dropbox.com/sh/kwdcib5snp9fxhd/AADGcXma1bsdoo6ikwHLDY-fa?dl=0) |  |[---]() |  |
-| 18°C Chinook |  | 18°C Chinook |  | 18°C Chinook |  |
-| 20°C Chinook |  | 20°C Chinook |  | 20°C Chinook |  |
-| 2-4°C Steelhead |  | 2-4°C Steelhead |  | 2-4°C Steelhead |  |
+| 18°C Chinook |  | [18°C Chinook video](https://youtu.be/F3-b_R2ghUQ) |  | 18°C Chinook |  |
+| 20°C Chinook |  | [20°C Chinook video](https://youtu.be/bCVhsl5FbHY) |  | 20°C Chinook |  |
+| 2-4°C Steelhead |  | [2-4°C Steelhead video](https://youtu.be/hSAxhUHu3nQ)|  | 2-4°C Steelhead |  |
 
 
 | **South Fork Salmon** |    | **Tucannon** |    | **Upper Grand Ronde** |   |
