@@ -9,21 +9,21 @@ Model inputs/outputs are described below. Links to code, data, and model output 
 
 We've developed some [model output visualization tools](https://github.com/SouthForkResearch/StreamTemperature/wiki/Model-visualization-tools), and you can check out our [Youtube channel](https://www.youtube.com/channel/UCSn8_gq--OyVA9EhFDECBFg) for time-series animations of the model output. 
  
-## **Pre-Processing/Inputs**
+## **Inputs**
 
 ### Temperature logger data:
-+ Summarize water temperature data as 8-day means (starting 1 Jan in each year). 
-+ Review all data to remove common anomalies in water temperature data, such as leading and tailing air temperature readings, drying during low flow periods and burial in sediments. 
++ Water temperature data as 8-day mean mean/mean min/mean max (starting 1 Jan in each year). 
++ All data are reviewed to remove common anomalies in water temperature data, such as leading and tailing air temperature readings, drying during low flow periods and burial in sediments. 
 
 ### Land Surface Temperature [LST]:
-+  Download MODIS 8-day LST (MOD11A2 v005) at 1 km2 spatial resolution from NASA’s Earth Observing System Data and Information System (http://reverb.echo.nasa.gov).
-+  Time series gaps sometimes occur in LST due to atmospheric conditions and satellite location and function. Interpolate missing LST values (the cubic spline function from the zoo package (spline.na) works well. (http://zoo.r-forge.r-project.org/))
++  MODIS 8-day LST (MOD11A2 v005) at 1 km2 spatial resolution from NASA’s Earth Observing System Data and Information System (http://reverb.echo.nasa.gov).
++  Time series gaps sometimes occur in LST due to atmospheric conditions and satellite location and function. Missing LST values are interpolated (using the cubic spline function from the zoo package (spline.na) works well. (http://zoo.r-forge.r-project.org/))
 
 
 ### Networks:
-+  Generate vector coverages of stream segments for the included basins 
-+  Produce a continuous Reach Contributing Area [RCA] polygon from the network
-+  Summarize elevation for each RCA
++  Vector coverages of stream segments for the included basins 
++  Continuous Reach Contributing Area [RCA] polygon from the network
++  Min elevation for each RCA
 
 ## **Output**
 +    8-day estimates of mean stream temperature for every reach in the network as a .dbf table and network shapefile
