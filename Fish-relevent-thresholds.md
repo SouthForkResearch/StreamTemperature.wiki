@@ -28,7 +28,7 @@ Links to videos and output of images, graphs, and tables for all the included ba
 
 | **Methow** |    | **Lemhi** |    | **Secesh** |   |
 ---| --- | ---| ---| ---| ---|
-|[All Ouput](https://www.dropbox.com/sh/5hjn7f5nrpi15q6/AADp7jaoldaMfs9jiFcKJFwVa?dl=0) |  |[All Output]((https://www.dropbox.com/sh/kwdcib5snp9fxhd/AADGcXma1bsdoo6ikwHLDY-fa?dl=0) |  |[All Output](https://www.dropbox.com/sh/up24gvsfmodqtfb/AACgV9-tU9AjnK-xVxNS77lna?dl=0) |  |
+|[All Ouput](https://www.dropbox.com/sh/5hjn7f5nrpi15q6/AADp7jaoldaMfs9jiFcKJFwVa?dl=0) |  |[All Output](https://www.dropbox.com/sh/kwdcib5snp9fxhd/AADGcXma1bsdoo6ikwHLDY-fa?dl=0) |  |[All Output](https://www.dropbox.com/sh/up24gvsfmodqtfb/AACgV9-tU9AjnK-xVxNS77lna?dl=0) |  |
 | [18°C Chinook video](https://youtu.be/EFMqYAsjyUc) |  | [18°C Chinook video](https://youtu.be/F3-b_R2ghUQ) |  | 18°C Chinook |  |
 | [20°C Chinook video](https://youtu.be/pFVV2PDwzYc) |  | [20°C Chinook video](https://youtu.be/bCVhsl5FbHY) |  | 20°C Chinook |  |
 | [2-4°C Steelhead video](https://youtu.be/bkppWRJX5jc) |  | [2-4°C Steelhead video](https://youtu.be/hSAxhUHu3nQ)|  | 2-4°C Steelhead |  |
