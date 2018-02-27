@@ -34,12 +34,12 @@ Links to videos and output of images, graphs, and tables for all the included ba
 | [2-4°C Steelhead video](https://youtu.be/bkppWRJX5jc) |  | [2-4°C Steelhead video](https://youtu.be/hSAxhUHu3nQ)|  | [2-4°C Steelhead](https://youtu.be/SYWSHN8xWVM) |  |
 
 
-| **South Fork Salmon** |    | **Tucannon** |    | **Upper Grand Ronde** |   |
+| **South Fork Salmon** |    | **Tucannon** |    | **Upper Grande Ronde** |   |
 ---| --- | ---| ---| ---| ---|
-|[---]() |  |[All Output](https://www.dropbox.com/sh/hjhyzd1yqb1olsw/AADALQIyRe2IwCCo9iOEZWbEa?dl=0) |  |[---]() |  |
-| 18°C Chinook |  | [18°C Chinook video](https://youtu.be/9977s275GRc) |  | 18°C Chinook |  |
-| 20°C Chinook |  | [20°C Chinook video](https://youtu.be/zyIB8j24ZyA) |  | 20°C Chinook |  |
-| 2-4°C Steelhead |  | [2-4°C Steelhead video](https://youtu.be/aaO8D1Xez1w) |  | 2-4°C Steelhead |  |
+|[---]() |  |[All Output](https://www.dropbox.com/sh/hjhyzd1yqb1olsw/AADALQIyRe2IwCCo9iOEZWbEa?dl=0) |  |[All Output](https://www.dropbox.com/sh/49jzpmyxctb7oo3/AADIRXAbeD_8el31PQi6fYVDa?dl=0) |  |
+| 18°C Chinook |  | [18°C Chinook video](https://youtu.be/9977s275GRc) |  | [18°C Chinook](https://youtu.be/mfnScZGygRg) |  |
+| 20°C Chinook |  | [20°C Chinook video](https://youtu.be/zyIB8j24ZyA) |  | [20°C Chinook](https://youtu.be/Oyo3ayWodfc) |  |
+| 2-4°C Steelhead |  | [2-4°C Steelhead video](https://youtu.be/aaO8D1Xez1w) |  | [2-4°C Steelhead](https://youtu.be/ecL3N30rsEs) |  |
 
 
 
