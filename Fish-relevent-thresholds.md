@@ -29,24 +29,24 @@ Links to videos and output of images, graphs, and tables for all the included ba
 | **Methow** |    | **Lemhi** |    | **Secesh** |   |
 ---| --- | ---| ---| ---| ---|
 |[All Ouput](https://www.dropbox.com/sh/5hjn7f5nrpi15q6/AADp7jaoldaMfs9jiFcKJFwVa?dl=0) |  |[All Output](https://www.dropbox.com/sh/kwdcib5snp9fxhd/AADGcXma1bsdoo6ikwHLDY-fa?dl=0) |  |[All Output](https://www.dropbox.com/sh/up24gvsfmodqtfb/AACgV9-tU9AjnK-xVxNS77lna?dl=0) |  |
-| [18°C Chinook video](https://youtu.be/EFMqYAsjyUc) |  | [18°C Chinook video](https://youtu.be/F3-b_R2ghUQ) |  | [18°C Chinook](https://youtu.be/HFakIrfCoB4) |  |
-| [20°C Chinook video](https://youtu.be/pFVV2PDwzYc) |  | [20°C Chinook video](https://youtu.be/bCVhsl5FbHY) |  | [20°C Chinook](https://youtu.be/T4Zl4rF3VQI) |  |
-| [2-4°C Steelhead video](https://youtu.be/bkppWRJX5jc) |  | [2-4°C Steelhead video](https://youtu.be/hSAxhUHu3nQ)|  | [2-4°C Steelhead](https://youtu.be/SYWSHN8xWVM) |  |
+| [18°C Chinook video](https://youtu.be/EFMqYAsjyUc) |  | [18°C Chinook video](https://youtu.be/F3-b_R2ghUQ) |  | [18°C Chinook video](https://youtu.be/HFakIrfCoB4) |  |
+| [20°C Chinook video](https://youtu.be/pFVV2PDwzYc) |  | [20°C Chinook video](https://youtu.be/bCVhsl5FbHY) |  | [20°C Chinook video](https://youtu.be/T4Zl4rF3VQI) |  |
+| [2-4°C Steelhead video](https://youtu.be/bkppWRJX5jc) |  | [2-4°C Steelhead video](https://youtu.be/hSAxhUHu3nQ)|  | [2-4°C Steelhead video](https://youtu.be/SYWSHN8xWVM) |  |
 
 
 | **South Fork Salmon** |    | **Tucannon** |    | **Upper Grande Ronde** |   |
 ---| --- | ---| ---| ---| ---|
 |[All Output](https://www.dropbox.com/sh/4v7djh53s9aqd37/AAD7Fz-ELEnB3bg76XHrV85Ra?dl=0) |  |[All Output](https://www.dropbox.com/sh/hjhyzd1yqb1olsw/AADALQIyRe2IwCCo9iOEZWbEa?dl=0) |  |[All Output](https://www.dropbox.com/sh/49jzpmyxctb7oo3/AADIRXAbeD_8el31PQi6fYVDa?dl=0) |  |
-| [18°C Chinook](https://youtu.be/dEVif-6OebM) |  | [18°C Chinook video](https://youtu.be/9977s275GRc) |  | [18°C Chinook](https://youtu.be/mfnScZGygRg) |  |
-| [20°C Chinook](https://youtu.be/crGX9nZthsA) |  | [20°C Chinook video](https://youtu.be/zyIB8j24ZyA) |  | [20°C Chinook](https://youtu.be/Oyo3ayWodfc) |  |
-| [2-4°C Steelhead](https://youtu.be/bd4mARoQn6Y) |  | [2-4°C Steelhead video](https://youtu.be/aaO8D1Xez1w) |  | [2-4°C Steelhead](https://youtu.be/ecL3N30rsEs) |  |
+| [18°C Chinook video](https://youtu.be/dEVif-6OebM) |  | [18°C Chinook video](https://youtu.be/9977s275GRc) |  | [18°C Chinook video](https://youtu.be/mfnScZGygRg) |  |
+| [20°C Chinook video](https://youtu.be/crGX9nZthsA) |  | [20°C Chinook video](https://youtu.be/zyIB8j24ZyA) |  | [20°C Chinook video](https://youtu.be/Oyo3ayWodfc) |  |
+| [2-4°C Steelhead video](https://youtu.be/bd4mARoQn6Y) |  | [2-4°C Steelhead video](https://youtu.be/aaO8D1Xez1w) |  | [2-4°C Steelhead video](https://youtu.be/ecL3N30rsEs) |  |
 
 
 
 | **Upper Salmon** |    | **Wenatchee** |    | **Yankee Fork** |   |
 ---| --- | ---| ---| ---| ---|
 |[All Output](https://www.dropbox.com/sh/d00iatf2ye2udcu/AAAmS_Bo-EoRTp-uZRiuZaMla?dl=0) |  |[All Output](https://www.dropbox.com/sh/gs8eh8h98sbkof3/AABeu2uP_n1B_qJ99L0tKwXwa?dl=0) |  |[---]() |  |
-| [18°C Chinook](https://youtu.be/j8fhZrVwtK4) |  | [18°C Chinook video](https://youtu.be/N0ErL5IF02s) |  | 18°C Chinook |  |
-| [20°C Chinook](https://youtu.be/ojt0XDTTsc0) |  | [20°C Chinook video](https://youtu.be/seU7DvTV_tw) |  | 20°C Chinook |  |
-| [2-4°C Steelhead](https://youtu.be/TnTvBdcUpKk) |  | [2-4°C Steelhead video](https://youtu.be/2aBRseCmH14) |  | 2-4°C Steelhead |  |
+| [18°C Chinook video](https://youtu.be/j8fhZrVwtK4) |  | [18°C Chinook video](https://youtu.be/N0ErL5IF02s) |  | 18°C Chinook |  |
+| [20°C Chinook video](https://youtu.be/ojt0XDTTsc0) |  | [20°C Chinook video](https://youtu.be/seU7DvTV_tw) |  | 20°C Chinook |  |
+| [2-4°C Steelhead video](https://youtu.be/TnTvBdcUpKk) |  | [2-4°C Steelhead video](https://youtu.be/2aBRseCmH14) |  | 2-4°C Steelhead |  |
 
