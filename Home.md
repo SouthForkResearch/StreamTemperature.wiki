@@ -6,7 +6,9 @@ This repository includes R code used to model stream temperature in watersheds i
 Although water temperature is important to stream biota, it’s difficult to collect in a spatially and temporally continuous fashion. We have developed two kinds of models that can easily be used to estimate stream temperature within watersheds.  Our newest model uses several years of temperature logger data and a suite of temporal and spatial variables to create a model that can be used to *predict* stream temperature outside of the range of temperature monitoring. We have also generated an extensive library of stream temperature models for 2011-2017 that utilize the Land Surface Temperature Modeling approach described below.  Model outputs, code, and movies for this model are also available from this repository. 
 
 ## Predictive Stream Temperature Models
-This model was developed by Jared Siegel (SFR) in 2017 and results to date are currently being prepared for a manuscript.  A powerpoint summary of the model is available [here]() and model results and movies for the Wenatchee, Tucannon, and Middle Fork John Day will be posted online in summer 2018.
+These models depend on a suite of climatic and spatial variables to make predictions outside the temporal extent of logger coverage and thus extend spatiotemporal time series of stream temperature data. They are fit across multiple years of monitoring data to parameterize the effects of inter and intra annual climate variability on stream temperature. They can then be used to make daily predictions for any year.
+
+To date, data from 2011-2017 has been used to predict daily in-stream temperature means as early as 1997. This model was developed by Jared Siegel (SFR) in 2017 and results to date are currently being prepared for a manuscript.  A powerpoint summary of the model is available [here]() and model results and movies for the Wenatchee, Tucannon, and Middle Fork John Day will be posted online in summer 2018.
 
 
 ## Land Surface Temperature Models
